@@ -33,7 +33,7 @@
         <application type="plugin" version="4.0.0" xml:id="x8d628f58-f4f4-46e0-b358-84f96bde760d">
           <name xml:id="x8e5ae5e6-872f-442f-9164-447354f0ce64">Sibelius to MEI 4 Exporter (4.0.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="c4e279197d10b1a3d85b08957b737ee3251c1b99" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="xffa3c44d-317f-46d2-bc99-7a3c2f71c160">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-10" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -167,15 +167,13 @@
           <scoreDef xml:id="x6f448a49-af12-4892-b082-a8580441c5b2">
             <staffGrp bar.thru="true" xml:id="x7a9d0819-d9da-4176-a06c-98ab21724a84">
               <staffDef lines="5" n="1" xml:id="xce688636-47aa-4ad1-a116-b6cfbb5bbb0c">
-                <keySig xml:id="x35c1c213-8902-49cf-83f4-d59390433cb9">
-                  <supplied resp="#bw">
-                    <keyAccid accid="f" pname="b" xml:id="kd01c05fc-8fdf-47bb-a3b5-92685f50eeb3"/>
-                  </supplied>
-                </keySig>
+                <keySig xml:id="x35c1c213-8902-49cf-83f4-d59390433cb9"/>
                 <supplied resp="#bw">
                   <clef line="2" shape="G" xml:id="x96bc598f-8b91-40d9-be94-92aedbd6f492"/>
                 </supplied>
-                <meterSig count="3" unit="4"/>
+                <supplied resp="#bw">
+                  <meterSig count="3" unit="4" xml:id="kd01c05fc-8fdf-47bb-a3b5-92685f50eeb3"/>
+                </supplied>
               </staffDef>
             </staffGrp>
           </scoreDef>
