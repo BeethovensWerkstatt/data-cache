@@ -32,7 +32,7 @@
         <application type="plugin" version="4.0.0" xml:id="x048fe9ff-7c06-4cfb-8372-34e499dfbe45">
           <name xml:id="x515b1881-5986-4142-ab44-4a233d744599">Sibelius to MEI 4 Exporter (4.0.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="x5844a647-e148-45a4-aea2-aef44817dbbe">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-22" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -236,9 +236,9 @@
                 <layer n="1" xml:id="x357ef112-b9f4-4435-8b1f-e65f65b472bd">
                   <choice>
                     <orig>
-                      <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p005_wz06_dt.xml#d155f219b-5277-4968-9bc0-3969bea546b1" dur="8" oct="3" pname="c" stem.dir="up" xml:id="oa2229e8e-3a68-42af-b5b3-89ae0703fb98">
+                      <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p005_wz06_dt.xml#d155f219b-5277-4968-9bc0-3969bea546b1" dur="8" oct="3" pname="c" stem.dir="up" xml:id="ox410bdde5-8332-4e02-a825-7434f1720587">
                         <supplied resp="#bw">
-                          <accid accid.ges="s" xml:id="x6bd35196-9dfa-4b7f-9063-58510ea35009"/>
+                          <accid accid.ges="s" xml:id="ox6bd35196-9dfa-4b7f-9063-58510ea35009"/>
                         </supplied>
                       </note>
                     </orig>

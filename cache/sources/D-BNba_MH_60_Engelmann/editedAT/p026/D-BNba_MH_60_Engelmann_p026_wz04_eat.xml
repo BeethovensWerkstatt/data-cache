@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="xa397ef2b-87d9-44a0-b9d6-828b2b4acbfa">
           <name xml:id="xbb2d8d63-75a7-4c32-967e-7483e3f96d2a">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="xe7cb0917-b97c-4e97-a995-340333d5e3ff">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-22" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -225,7 +225,7 @@
               </staff>
               <dir corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p026_wz04_dt.xml#d3f165131-60a8-4e46-96ef-8910f9691f45" layer="1" place="below" staff="2" tstamp="1" xml:id="xba69a495-5984-400a-8f4b-61b283cdd6ff">Schluß des ersten theils</dir>
             </measure>
-            <measure corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p026_wz04_dt.xml#d83c0ac17-413e-4ab3-8a86-8ccf905709ac ../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p026_wz04_dt.xml#df0764adb-9d21-4f8e-bfa6-257335c89672" n="2" xml:id="x8d5a403f-26c0-4676-a1c1-0cce5c053fa6">
+            <measure corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p026_wz04_dt.xml#d83c0ac17-413e-4ab3-8a86-8ccf905709ac" n="2" xml:id="x8d5a403f-26c0-4676-a1c1-0cce5c053fa6">
               <staff n="1" xml:id="x53cb3a2b-45c8-4f8c-986e-10275d85458e">
                 <layer n="1" xml:id="x6c2f96ab-f1ad-45af-9b95-f879c5b0c3f8">
                   <rest corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p026_wz04_dt.xml#da1897d16-124e-487b-847c-d2f7ce35e689" dur="8" xml:id="xad0cdcc1-8b60-4b67-8c50-283c1c5d86c4"/>
@@ -247,7 +247,7 @@
               </staff>
             </measure>
             <sb corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p026_wz04_dt.xml#s9e662408-ed3f-4b00-a168-104cd112d1cd" xml:id="s1822d2f2-1fa8-4550-9df8-7e91f668341e"/>
-            <measure n="3" xml:id="xf331a310-f88b-470a-8619-ba354efa2d62">
+            <measure corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p026_wz04_dt.xml#dfc6f7b42-71bc-43bb-8162-3c4c4ec9186e" n="3" xml:id="xf331a310-f88b-470a-8619-ba354efa2d62">
               <staff n="1" xml:id="x516b2907-b4e1-43cd-940c-d5a77603ad4a">
                 <layer n="1" xml:id="x32b0bafd-f6d4-4f28-b334-9283a3156a2a">
                   <rest corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p026_wz04_dt.xml#d0c63ed72-76b7-48df-8c17-6f641e09b48c" dur="8" xml:id="xf6e94022-aba0-4d4a-bedc-43ac76fd2854"/>

@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="x28c1b5d5-867b-4db8-98c0-606c94b0266c">
           <name xml:id="xf4bf3d24-6df2-4d5a-8d69-b4971fe2a15d">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="x094dcc3a-61d5-4b98-b02c-2d9f40e5791c">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-22" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -314,8 +314,8 @@
                   <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#d256012b4-96fa-44f1-b810-fd2d0208c47d" dur="2" oct="4" pname="d" stem.dir="up" xml:id="x6dad433b-d787-47d4-817b-7e3a2e621e08"/>
                   <choice>
                     <orig>
-                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#decdf2f33-4994-4456-99fd-5b24739c2354" dur="2" oct="4" pname="f" stem.dir="up" xml:id="o51e5660d-bde0-4854-8c83-38c1cbbe6392">
-                        <accid accid="f" corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#d2a492607-ae4a-4135-8fc5-56669bf3c4bb" xml:id="x18a017fb-7bf1-4a5f-b074-5abab1d1a473"/>
+                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#decdf2f33-4994-4456-99fd-5b24739c2354" dur="2" oct="4" pname="f" stem.dir="up" xml:id="oxbe63b50f-2ba8-4442-b9b8-b972171547de">
+                        <accid accid="f" corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#d2a492607-ae4a-4135-8fc5-56669bf3c4bb" xml:id="ox18a017fb-7bf1-4a5f-b074-5abab1d1a473"/>
                       </note>
                     </orig>
                     <reg resp="#bw">
@@ -364,9 +364,9 @@
                   </note>
                   <choice>
                     <orig>
-                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#d33b1e421-aaed-4c55-93ba-910ab7ad6fd5" dur="4" oct="3" pname="d" stem.dir="down" xml:id="o3b1612a3-3306-444c-9153-27719439c071">
+                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#d33b1e421-aaed-4c55-93ba-910ab7ad6fd5" dur="4" oct="3" pname="d" stem.dir="down" xml:id="ox914aa2df-3db4-4892-87d8-3ecfb6006aef">
                         <supplied resp="#bw">
-                          <accid accid.ges="f" xml:id="x05c04a73-f42a-4d50-a4a8-7b25fe2291b4"/>
+                          <accid accid.ges="f" xml:id="ox05c04a73-f42a-4d50-a4a8-7b25fe2291b4"/>
                         </supplied>
                       </note>
                     </orig>
@@ -380,9 +380,9 @@
                   </choice>
                   <choice>
                     <orig>
-                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#d8f24328e-d486-4731-8898-1217d8a36f5d" dur="4" oct="3" pname="d" stem.dir="down" xml:id="oa627264c-a65d-440a-a03c-4477a41ad4ac">
+                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#d8f24328e-d486-4731-8898-1217d8a36f5d" dur="4" oct="3" pname="d" stem.dir="down" xml:id="oxa4a1f1a6-befa-46ab-82ba-dfc7a394938f">
                         <supplied resp="#bw">
-                          <accid accid.ges="f" xml:id="x8e8e434f-6118-4ded-8221-bd79890dee7a"/>
+                          <accid accid.ges="f" xml:id="ox8e8e434f-6118-4ded-8221-bd79890dee7a"/>
                         </supplied>
                       </note>
                     </orig>
@@ -396,9 +396,9 @@
                   </choice>
                   <choice>
                     <orig>
-                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#d3b96a3d6-4c00-4ed9-a303-b640491afaa5" dur="4" oct="3" pname="c" stem.dir="down" xml:id="ob55cec6d-188d-4013-ab15-ce11b883513d">
+                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#d3b96a3d6-4c00-4ed9-a303-b640491afaa5" dur="4" oct="3" pname="c" stem.dir="down" xml:id="oxb8c52950-022b-41eb-9100-16668fc650d8">
                         <supplied resp="#bw">
-                          <accid accid.ges="f" xml:id="xbc361f13-e44f-4e21-b924-aafe53523949"/>
+                          <accid accid.ges="f" xml:id="oxbc361f13-e44f-4e21-b924-aafe53523949"/>
                         </supplied>
                       </note>
                     </orig>
@@ -436,9 +436,9 @@
                   </note>
                   <choice>
                     <orig>
-                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#dee7be7b7-7f44-48dc-bfde-d3d04b47c9df" dur="4" oct="3" pname="d" stem.dir="down" xml:id="o3f2d95f3-d63e-4653-914c-73441af674e2">
+                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#dee7be7b7-7f44-48dc-bfde-d3d04b47c9df" dur="4" oct="3" pname="d" stem.dir="down" xml:id="ox305abbb4-51f7-4d00-ba83-aea9a9a08ee3">
                         <supplied resp="#bw">
-                          <accid accid.ges="f" xml:id="x427a1a09-0868-4ae9-932c-52e937375bb2"/>
+                          <accid accid.ges="f" xml:id="ox427a1a09-0868-4ae9-932c-52e937375bb2"/>
                         </supplied>
                       </note>
                     </orig>
@@ -469,9 +469,9 @@
                   </note>
                   <choice>
                     <orig>
-                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#d46d7a475-50fd-4e2a-9052-ce6d3ce94732" dur="4" oct="3" pname="c" stem.dir="down" xml:id="o5140e902-9a88-412d-ba1e-74786142f978">
+                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#d46d7a475-50fd-4e2a-9052-ce6d3ce94732" dur="4" oct="3" pname="c" stem.dir="down" xml:id="oxa5b48f14-c34a-47c4-a7bb-b97f3cda7245">
                         <supplied resp="#bw">
-                          <accid accid="f" xml:id="x178e0b94-2149-4f3c-984d-cfaaa763541a"/>
+                          <accid accid="f" xml:id="ox178e0b94-2149-4f3c-984d-cfaaa763541a"/>
                         </supplied>
                       </note>
                     </orig>
@@ -490,9 +490,9 @@
                   </note>
                   <choice>
                     <orig>
-                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#d221c2118-8f5e-4174-aa94-745ddd2f3b20" dur="4" oct="3" pname="c" stem.dir="down" xml:id="o6107919e-f74b-43c5-ae13-9851b5d2bf83">
+                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz01_dt.xml#d221c2118-8f5e-4174-aa94-745ddd2f3b20" dur="4" oct="3" pname="c" stem.dir="down" xml:id="oxe0e4e5c1-feb9-4a1f-b4bc-fedcc8ca32b3">
                         <supplied resp="#bw">
-                          <accid accid.ges="f" xml:id="x997e2220-209e-42d9-87ab-593c3e76785f"/>
+                          <accid accid.ges="f" xml:id="ox997e2220-209e-42d9-87ab-593c3e76785f"/>
                         </supplied>
                       </note>
                     </orig>

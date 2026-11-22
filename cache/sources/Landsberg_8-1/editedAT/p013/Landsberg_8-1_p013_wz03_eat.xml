@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="xee0408d3-92f1-4973-b085-1a36b77f9682">
           <name xml:id="x115dc969-d16e-45a0-a878-71dafa2ee81c">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="x365c56d4-a8a0-47b4-b58d-be8f52a8a32c">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-22" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -191,10 +191,20 @@
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#df18944d3-fd01-4e1b-8b33-fa09f2e50206" dur="4" oct="5" pname="d" stem.dir="down" xml:id="x13c1fed0-a046-475e-a1b1-2b6c3fbc203e"/>
                   <rest corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#d68ea6590-fb15-4f4d-b952-5fee7e69d75d" dur="8" xml:id="x6fb1f73d-3a96-45c4-bd21-c161771e7946"/>
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#bf135f58b-18cf-44c3-b4c1-2e26ddd471c7 ../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#b477a62c8-a03c-4cf9-85b3-a8c6afeb9794 ../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#b929c80b4-e036-4f59-942b-82de64451454" xml:id="x7063affb-e027-4fcf-9ba0-b864d4c10bce">
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#da8fd93dc-1cfc-4bba-8feb-f45d0fa82c8c" dur="16" oct="5" pname="c" stem.dir="down" xml:id="x74c94efa-c2c8-417e-80ef-dc369485109f">
-                      <accid accid="s" corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#defbd3f21-af06-4bc4-b722-98a0b72ef525" xml:id="x01d98007-2d33-47a1-a256-a39f88cb7eb6"/>
-                      <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#d5f8fcbf3-3521-439b-8baf-a0589be8706b" xml:id="d5c16e83e-d4fc-414f-ae9b-96095372c1df"/>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#da8fd93dc-1cfc-4bba-8feb-f45d0fa82c8c" dur="32" oct="5" pname="c" stem.dir="down" xml:id="ox74c94efa-c2c8-417e-80ef-dc369485109f">
+                          <accid accid="s" corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#defbd3f21-af06-4bc4-b722-98a0b72ef525" xml:id="ox01d98007-2d33-47a1-a256-a39f88cb7eb6"/>
+                          <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#d5f8fcbf3-3521-439b-8baf-a0589be8706b" xml:id="od5c16e83e-d4fc-414f-ae9b-96095372c1df"/>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#da8fd93dc-1cfc-4bba-8feb-f45d0fa82c8c" dur="16" oct="5" pname="c" stem.dir="down" xml:id="x74c94efa-c2c8-417e-80ef-dc369485109f">
+                          <accid accid="s" corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#defbd3f21-af06-4bc4-b722-98a0b72ef525" xml:id="x01d98007-2d33-47a1-a256-a39f88cb7eb6"/>
+                          <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#d5f8fcbf3-3521-439b-8baf-a0589be8706b" xml:id="d5c16e83e-d4fc-414f-ae9b-96095372c1df"/>
+                        </note>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz03_dt.xml#dcd724c17-ad01-4b79-8b19-35f25fc21d38" dur="32" oct="5" pname="c" stem.dir="down" xml:id="x0d0df65e-86a0-4a32-ba39-3a21c80312d2">
                       <supplied resp="#bw">
                         <accid accid.ges="s" xml:id="x02abb369-5087-46f1-90c3-4625080bdf42"/>

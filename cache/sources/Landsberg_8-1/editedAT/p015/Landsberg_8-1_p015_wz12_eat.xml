@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="x7b73a027-2d9e-4a36-9c06-2dfb10ed2515">
           <name xml:id="x509e6ecd-2ac7-48a7-ac75-4bd5a0ac6bf5">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="xc39159cb-36f8-4971-8652-6d1eb9a1ca79">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-22" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -212,12 +212,21 @@
               <staff n="1" xml:id="x04071a31-52ca-4d89-9a3a-7548457ee0e3">
                 <layer n="1" xml:id="x6f966f0a-00f3-49e9-a801-485e0ebb0938">
                   <space dur="4" xml:id="x8f8f449a-ffd3-48d5-9077-e0174c78e406"/>
-                  <note corresp="../diplomaticTranscripts/Landsberg_8-1_p015_wz12_dt.xml#de7421994-8237-4326-8548-33d24ec16809" dur="4" oct="3" pname="b" stem.dir="down" xml:id="x5975c76c-871c-4208-9910-b371a4d9a5d3">
-                    <accid accid="f" corresp="../diplomaticTranscripts/Landsberg_8-1_p015_wz12_dt.xml#d5e1837b0-99e4-4163-9936-76fd88797e5b" func="caution" xml:id="xaea0daac-fe3f-4306-9916-7612a91d7286"/>
-                    <supplied resp="#bw">
-                      <dot xml:id="d5959dcf4-24ac-45c7-858f-f6409471a770"/>
-                    </supplied>
-                  </note>
+                  <choice>
+                    <orig>
+                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p015_wz12_dt.xml#de7421994-8237-4326-8548-33d24ec16809" dur="4" oct="3" pname="b" stem.dir="down" xml:id="ox5975c76c-871c-4208-9910-b371a4d9a5d3">
+                        <accid accid="f" corresp="../diplomaticTranscripts/Landsberg_8-1_p015_wz12_dt.xml#d5e1837b0-99e4-4163-9936-76fd88797e5b" func="caution" xml:id="oxaea0daac-fe3f-4306-9916-7612a91d7286"/>
+                      </note>
+                    </orig>
+                    <reg resp="#bw">
+                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p015_wz12_dt.xml#de7421994-8237-4326-8548-33d24ec16809" dur="4" oct="3" pname="b" stem.dir="down" xml:id="x5975c76c-871c-4208-9910-b371a4d9a5d3">
+                        <accid accid="f" corresp="../diplomaticTranscripts/Landsberg_8-1_p015_wz12_dt.xml#d5e1837b0-99e4-4163-9936-76fd88797e5b" func="caution" xml:id="xaea0daac-fe3f-4306-9916-7612a91d7286"/>
+                        <supplied resp="#bw">
+                          <dot xml:id="d5959dcf4-24ac-45c7-858f-f6409471a770"/>
+                        </supplied>
+                      </note>
+                    </reg>
+                  </choice>
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p015_wz12_dt.xml#db38b578c-79be-4a95-ae0f-6ab6b11a379d" dur="8" oct="3" pname="g" stem.dir="down" xml:id="x2e729ca5-6604-4df3-95e0-e8ebd5b159a9"/>
                 </layer>
                 <layer n="2" xml:id="xf540c354-71c1-4c85-af08-fbef762fb95f">

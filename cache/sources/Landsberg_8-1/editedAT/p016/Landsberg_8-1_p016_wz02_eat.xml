@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="x55f79e8b-0aaa-4a9e-ab9b-c171ff2b745e">
           <name xml:id="xf19a1cd2-1376-4e1a-b76e-49c20346c0e9">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="xc477d637-37fb-40a9-b12e-0d79d0e0f6cb">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-22" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -293,11 +293,22 @@
               <staff n="2" xml:id="x63975ec2-8bb1-4520-9b4b-c54b2f09c1b8">
                 <layer n="1" xml:id="xc9046778-8281-4bd8-9bbd-69b53609ffc0">
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p016_wz02_dt.xml#d615de71e-fbd5-4913-a8f8-27111f0d8fec" dur="4" oct="3" pname="f" stem.dir="down" xml:id="xd8a070c1-f23b-4e9b-9ca0-a5687a0a91ce"/>
-                  <note corresp="../diplomaticTranscripts/Landsberg_8-1_p016_wz02_dt.xml#df22773e9-c0f7-48e0-9360-1ce23a27f2b5" dur="8" oct="2" pname="b" stem.dir="down" xml:id="xe5bdbfd2-afbd-4e09-a863-798e3655235c">
-                    <supplied resp="#bw">
-                      <accid accid.ges="f" xml:id="x95183309-f31b-46f2-a25f-fe1a4671743f"/>
-                    </supplied>
-                  </note>
+                  <choice>
+                    <orig>
+                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p016_wz02_dt.xml#df22773e9-c0f7-48e0-9360-1ce23a27f2b5" dur="4" oct="2" pname="b" stem.dir="down" xml:id="oxe5bdbfd2-afbd-4e09-a863-798e3655235c">
+                        <supplied resp="#bw">
+                          <accid accid.ges="f" xml:id="ox95183309-f31b-46f2-a25f-fe1a4671743f"/>
+                        </supplied>
+                      </note>
+                    </orig>
+                    <reg resp="#bw">
+                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p016_wz02_dt.xml#df22773e9-c0f7-48e0-9360-1ce23a27f2b5" dur="8" oct="2" pname="b" stem.dir="down" xml:id="xe5bdbfd2-afbd-4e09-a863-798e3655235c">
+                        <supplied resp="#bw">
+                          <accid accid.ges="f" xml:id="x95183309-f31b-46f2-a25f-fe1a4671743f"/>
+                        </supplied>
+                      </note>
+                    </reg>
+                  </choice>
                 </layer>
               </staff>
             </measure>

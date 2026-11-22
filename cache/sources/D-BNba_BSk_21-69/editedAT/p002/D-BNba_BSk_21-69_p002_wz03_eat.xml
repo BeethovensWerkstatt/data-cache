@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="x98c51f4b-c219-4d9c-8b64-87a9615a8b47">
           <name xml:id="xe6414fac-e850-4194-8cf5-27eed58b8a0f">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="x81859f95-45cd-4b2e-bc93-9a11f80c1716">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-22" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -236,7 +236,14 @@
                 <layer n="1" xml:id="x3dcd6222-e2bb-4333-8450-4cf735eb3af2">
                   <beam corresp="../diplomaticTranscripts/D-BNba_BSk_21-69_p002_wz03_dt.xml#b8a50cfb4-3e7e-401d-9848-f247f430753a" xml:id="x7c63f4e0-2270-429e-9e69-73f753c32c1a">
                     <tuplet bracket.visible="false" endid="#xaff80083-d562-4662-9bbf-70005d674e16" num="6" num.format="count" numbase="4" startid="#x223de7eb-3597-44aa-a8ec-3847b5832a97" xml:id="xd16cefb7-0ffb-4ac8-b61e-de106553def4">
-                      <note corresp="../diplomaticTranscripts/D-BNba_BSk_21-69_p002_wz03_dt.xml#d2b8a6d63-4b04-45ba-82b0-1241cac414b3" dur="8" oct="5" pname="d" stem.dir="down" xml:id="x223de7eb-3597-44aa-a8ec-3847b5832a97"/>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/D-BNba_BSk_21-69_p002_wz03_dt.xml#d2b8a6d63-4b04-45ba-82b0-1241cac414b3" dur="4" oct="5" pname="d" stem.dir="down" xml:id="ox223de7eb-3597-44aa-a8ec-3847b5832a97"/>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/D-BNba_BSk_21-69_p002_wz03_dt.xml#d2b8a6d63-4b04-45ba-82b0-1241cac414b3" dur="8" oct="5" pname="d" stem.dir="down" xml:id="x223de7eb-3597-44aa-a8ec-3847b5832a97"/>
+                        </reg>
+                      </choice>
                       <note corresp="../diplomaticTranscripts/D-BNba_BSk_21-69_p002_wz03_dt.xml#d6c9dcfe9-88e0-4b74-9066-6ea117375367" dur="8" oct="4" pname="b" stem.dir="down" xml:id="x0205cb57-a7fb-45e9-917a-d93915199f29">
                         <supplied resp="#bw">
                           <accid accid.ges="f" xml:id="xb22d4999-b61e-4eba-846e-46d4e08df22e"/>
@@ -244,7 +251,7 @@
                       </note>
                       <choice>
                         <orig>
-                          <note corresp="../diplomaticTranscripts/D-BNba_BSk_21-69_p002_wz03_dt.xml#d500d38ec-418c-4747-86b1-754b3320b62d" dur="8" oct="5" pname="d" stem.dir="down" xml:id="ocb8969cf-96e1-4dc3-8aad-1c2ce81ed545"/>
+                          <note corresp="../diplomaticTranscripts/D-BNba_BSk_21-69_p002_wz03_dt.xml#d500d38ec-418c-4747-86b1-754b3320b62d" dur="8" oct="5" pname="d" stem.dir="down" xml:id="ox46c68900-9f0c-4412-a621-692b4ee02256"/>
                         </orig>
                         <reg resp="#bw">
                           <note corresp="../diplomaticTranscripts/D-BNba_BSk_21-69_p002_wz03_dt.xml#d500d38ec-418c-4747-86b1-754b3320b62d" dur="8" oct="5" pname="c" stem.dir="down" xml:id="x46c68900-9f0c-4412-a621-692b4ee02256"/>

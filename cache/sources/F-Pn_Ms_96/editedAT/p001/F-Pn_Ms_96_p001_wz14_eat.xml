@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="x20928ae3-63d5-4b3a-aee0-61b8573e7d35">
           <name xml:id="xf472009d-3e57-4df5-b5a1-770aa0dab2e7">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="x885df6b0-2944-4f17-ba65-de7748a836b0">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-22" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -239,12 +239,30 @@
                     </note>
                   </bTrem>
                   <beam corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#b739a90cf-3ca4-489d-8151-c11e55b8e801" xml:id="x1da44aca-5251-4367-a134-df2daf62faad">
-                    <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#dc4ad5934-352f-4953-b19e-3482778cc69e" dur="16" oct="5" pname="f" stem.dir="up" xml:id="xf2b03bd6-e6f1-4e66-a630-db10857a2181"/>
-                    <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d6dcb6938-7f4f-46f6-95ec-3e532c72cbc6" dur="16" oct="5" pname="a" stem.dir="up" xml:id="x9730226a-5b9f-4c3e-8080-df7fc502269c">
-                      <supplied resp="#bw">
-                        <accid accid.ges="f" xml:id="x3095d042-0c50-4e7b-adcd-4341b9eb348f"/>
-                      </supplied>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#dc4ad5934-352f-4953-b19e-3482778cc69e" dur="8" oct="5" pname="f" stem.dir="up" xml:id="oxf2b03bd6-e6f1-4e66-a630-db10857a2181"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#dc4ad5934-352f-4953-b19e-3482778cc69e" dur="16" oct="5" pname="f" stem.dir="up" xml:id="xf2b03bd6-e6f1-4e66-a630-db10857a2181"/>
+                      </reg>
+                    </choice>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d6dcb6938-7f4f-46f6-95ec-3e532c72cbc6" dur="8" oct="5" pname="a" stem.dir="up" xml:id="ox9730226a-5b9f-4c3e-8080-df7fc502269c">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="ox3095d042-0c50-4e7b-adcd-4341b9eb348f"/>
+                          </supplied>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d6dcb6938-7f4f-46f6-95ec-3e532c72cbc6" dur="16" oct="5" pname="a" stem.dir="up" xml:id="x9730226a-5b9f-4c3e-8080-df7fc502269c">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="x3095d042-0c50-4e7b-adcd-4341b9eb348f"/>
+                          </supplied>
+                        </note>
+                      </reg>
+                    </choice>
                   </beam>
                 </layer>
                 <layer n="2" xml:id="x9de61780-1732-4cb9-9171-4c37865ef221">
@@ -294,13 +312,38 @@
                 <layer n="1" xml:id="x89d9d221-81ed-4caa-a562-adb8ca0c93ba">
                   <tuplet bracket.visible="false" endid="#xdb0f03c1-032f-4270-bc49-29d8ea6e7930" num="3" num.format="count" numbase="2" startid="#x86c7846a-68f5-40ee-adf5-e1f59db718ca" xml:id="x8e8f54df-2665-47e5-98aa-4e093e9665e6">
                     <beam corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#bd0a01cb2-edb0-4aee-9ac4-597d44c4a4ce" xml:id="x4c6b675e-409f-48ef-9838-dbf18ff3d14a">
-                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d83579edd-4bce-4b6d-a834-1578e854a3ce" dur="16" oct="5" pname="a" stem.dir="down" xml:id="x86c7846a-68f5-40ee-adf5-e1f59db718ca">
-                        <supplied resp="#bw">
-                          <accid accid.ges="f" xml:id="xa263be28-1765-4c54-990c-b39e3503bdde"/>
-                        </supplied>
-                      </note>
-                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d92acc7de-593f-42e3-98ba-0190eab5c250" dur="16" oct="5" pname="g" stem.dir="down" xml:id="x99c2ab1f-fff8-4b1b-9437-1edf0fafe5aa"/>
-                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#ddaa34448-cf01-48d7-83ca-7ac34714738f" dur="16" oct="5" pname="f" stem.dir="down" xml:id="xdb0f03c1-032f-4270-bc49-29d8ea6e7930"/>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d83579edd-4bce-4b6d-a834-1578e854a3ce" dur="8" oct="5" pname="a" stem.dir="down" xml:id="ox86c7846a-68f5-40ee-adf5-e1f59db718ca">
+                            <supplied resp="#bw">
+                              <accid accid.ges="f" xml:id="oxa263be28-1765-4c54-990c-b39e3503bdde"/>
+                            </supplied>
+                          </note>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d83579edd-4bce-4b6d-a834-1578e854a3ce" dur="16" oct="5" pname="a" stem.dir="down" xml:id="x86c7846a-68f5-40ee-adf5-e1f59db718ca">
+                            <supplied resp="#bw">
+                              <accid accid.ges="f" xml:id="xa263be28-1765-4c54-990c-b39e3503bdde"/>
+                            </supplied>
+                          </note>
+                        </reg>
+                      </choice>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d92acc7de-593f-42e3-98ba-0190eab5c250" dur="8" oct="5" pname="g" stem.dir="down" xml:id="ox99c2ab1f-fff8-4b1b-9437-1edf0fafe5aa"/>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d92acc7de-593f-42e3-98ba-0190eab5c250" dur="16" oct="5" pname="g" stem.dir="down" xml:id="x99c2ab1f-fff8-4b1b-9437-1edf0fafe5aa"/>
+                        </reg>
+                      </choice>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#ddaa34448-cf01-48d7-83ca-7ac34714738f" dur="8" oct="5" pname="f" stem.dir="down" xml:id="oxdb0f03c1-032f-4270-bc49-29d8ea6e7930"/>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#ddaa34448-cf01-48d7-83ca-7ac34714738f" dur="16" oct="5" pname="f" stem.dir="down" xml:id="xdb0f03c1-032f-4270-bc49-29d8ea6e7930"/>
+                        </reg>
+                      </choice>
                     </beam>
                   </tuplet>
                   <tuplet bracket.visible="false" endid="#x485494ba-9fff-4bfc-9033-b88405dd9af4" num="3" num.format="count" numbase="2" startid="#x54bcf631-b860-4d12-99f1-8fac0fdc8e65" xml:id="x2be89841-df10-4042-bc41-1808245fe24f">
@@ -337,17 +380,46 @@
                 <layer n="1" xml:id="x6e73ae8e-b54b-4630-ab1f-84e365b089fa">
                   <tuplet bracket.visible="false" endid="#x165a1fc9-761d-485b-90e9-12c2283658cf" num="3" num.format="count" numbase="2" startid="#xf846df28-3eba-439a-bb27-ac30cec0e7de" xml:id="xcc07fd04-97fc-4f84-92c6-3988e1b1fcca">
                     <beam corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#b4dd2cb93-2ddd-40b4-847d-75986166efb6" xml:id="xbc50ace7-5359-421c-ae76-90c4c56ab734">
-                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#df88131d9-adbe-4e03-b613-5e37c6055fb0" dur="16" oct="4" pname="g" stem.dir="down" xml:id="xf846df28-3eba-439a-bb27-ac30cec0e7de"/>
-                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d2f5f980c-e074-41cb-9b3e-cd2de6df3d59" dur="16" oct="4" pname="b" stem.dir="down" xml:id="xc34330ee-eb22-4d4c-82ac-58f99a85c7ae">
-                        <supplied resp="#bw">
-                          <accid accid.ges="f" xml:id="x188ad427-50c0-47de-9030-a2e3ebd563d4"/>
-                        </supplied>
-                      </note>
-                      <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d837189f0-548c-4165-a5cb-3922ec53d717" dur="16" oct="4" pname="a" stem.dir="down" xml:id="x165a1fc9-761d-485b-90e9-12c2283658cf">
-                        <supplied resp="#bw">
-                          <accid accid.ges="f" xml:id="x4b7b0e8b-57cf-498b-81cd-adedbde6e2dc"/>
-                        </supplied>
-                      </note>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#df88131d9-adbe-4e03-b613-5e37c6055fb0" dur="8" oct="4" pname="g" stem.dir="down" xml:id="oxf846df28-3eba-439a-bb27-ac30cec0e7de"/>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#df88131d9-adbe-4e03-b613-5e37c6055fb0" dur="16" oct="4" pname="g" stem.dir="down" xml:id="xf846df28-3eba-439a-bb27-ac30cec0e7de"/>
+                        </reg>
+                      </choice>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d2f5f980c-e074-41cb-9b3e-cd2de6df3d59" dur="8" oct="4" pname="b" stem.dir="down" xml:id="oxc34330ee-eb22-4d4c-82ac-58f99a85c7ae">
+                            <supplied resp="#bw">
+                              <accid accid.ges="f" xml:id="ox188ad427-50c0-47de-9030-a2e3ebd563d4"/>
+                            </supplied>
+                          </note>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d2f5f980c-e074-41cb-9b3e-cd2de6df3d59" dur="16" oct="4" pname="b" stem.dir="down" xml:id="xc34330ee-eb22-4d4c-82ac-58f99a85c7ae">
+                            <supplied resp="#bw">
+                              <accid accid.ges="f" xml:id="x188ad427-50c0-47de-9030-a2e3ebd563d4"/>
+                            </supplied>
+                          </note>
+                        </reg>
+                      </choice>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d837189f0-548c-4165-a5cb-3922ec53d717" dur="8" oct="4" pname="a" stem.dir="down" xml:id="ox165a1fc9-761d-485b-90e9-12c2283658cf">
+                            <supplied resp="#bw">
+                              <accid accid.ges="f" xml:id="ox4b7b0e8b-57cf-498b-81cd-adedbde6e2dc"/>
+                            </supplied>
+                          </note>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz14_dt.xml#d837189f0-548c-4165-a5cb-3922ec53d717" dur="16" oct="4" pname="a" stem.dir="down" xml:id="x165a1fc9-761d-485b-90e9-12c2283658cf">
+                            <supplied resp="#bw">
+                              <accid accid.ges="f" xml:id="x4b7b0e8b-57cf-498b-81cd-adedbde6e2dc"/>
+                            </supplied>
+                          </note>
+                        </reg>
+                      </choice>
                     </beam>
                   </tuplet>
                   <tuplet bracket.visible="false" endid="#xf40b7cdf-298e-46c2-bad1-5768561a01e7" num="3" num.format="count" numbase="2" startid="#x127aa9c7-af09-4167-8e76-67dc9fb87f15" xml:id="xfefe3825-8fe8-4e12-bf43-267e59d34c19">

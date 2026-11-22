@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="x2ee04744-9c88-4b0d-b851-fa3eb58d41b7">
           <name xml:id="x913a1b86-00ae-439e-b0fd-633d4dc4b4be">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="xbfc7fca1-358e-433c-831a-ce6fb08a6ecc">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-22" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -223,11 +223,18 @@
             <measure corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p013_wz08_dt.xml#df3c7ef9f-7d2f-49b8-b10c-e48ad8aa382c" n="4" xml:id="x93f6c517-b7d4-45a9-8440-74f01fd7f744">
               <staff n="1" xml:id="x8851d995-ee58-4822-acb9-5a5234659e33">
                 <layer n="1" xml:id="x44ac3317-f567-416d-8ff3-b78476833f1b">
-                  <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p013_wz08_dt.xml#d01eca105-ce46-4bfe-b0ab-31a276d64c16" dur="2" oct="3" pname="d" stem.dir="down" xml:id="x99944995-df46-43ab-b8de-d2d1ca72dbef">
-                    <supplied resp="#bw">
-                      <dot xml:id="d5b5916a1-2c4a-4099-8d9a-358444774b97"/>
-                    </supplied>
-                  </note>
+                  <choice>
+                    <orig>
+                      <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p013_wz08_dt.xml#d01eca105-ce46-4bfe-b0ab-31a276d64c16" dur="2" oct="3" pname="d" stem.dir="down" xml:id="ox99944995-df46-43ab-b8de-d2d1ca72dbef"/>
+                    </orig>
+                    <reg resp="#bw">
+                      <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p013_wz08_dt.xml#d01eca105-ce46-4bfe-b0ab-31a276d64c16" dur="2" oct="3" pname="d" stem.dir="down" xml:id="x99944995-df46-43ab-b8de-d2d1ca72dbef">
+                        <supplied resp="#bw">
+                          <dot xml:id="d5b5916a1-2c4a-4099-8d9a-358444774b97"/>
+                        </supplied>
+                      </note>
+                    </reg>
+                  </choice>
                 </layer>
               </staff>
             </measure>

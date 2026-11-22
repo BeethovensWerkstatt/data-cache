@@ -32,7 +32,7 @@
         <application type="plugin" version="4.0.0" xml:id="xde34031d-3dc8-42bb-a977-130e74f86184">
           <name xml:id="xa49f558b-11ee-4139-b9a3-70f5d981dd8f">Sibelius to MEI 4 Exporter (4.0.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="x0954a8aa-5718-4119-8e74-199cf91cf78b">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-22" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -220,13 +220,20 @@
                 </layer>
               </staff>
             </measure>
-            <measure n="3" right="invis" xml:id="x07b44f36-a67b-4552-9df8-f6d8d94a51bc">
+            <measure corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p011_wz03_dt.xml#dd012921d-2822-408b-a40d-3fb7298d08f5" n="3" xml:id="x07b44f36-a67b-4552-9df8-f6d8d94a51bc">
               <staff n="1" xml:id="xba60f4e6-b437-4588-90fe-1107e85f8a93">
                 <layer n="1" xml:id="x63828547-fb6a-4ac6-ae45-92f44496d04c">
                   <mSpace xml:id="s9dba03a0-c2de-4fde-869a-8b8bfb8fefa0"/>
                 </layer>
               </staff>
-              <dir corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p011_wz03_dt.xml#d88daf721-7743-4f4a-8234-1bbc5fb89231" layer="1" place="within" staff="1" tstamp="0.5" xml:id="x7984a27e-a5c3-490a-bb85-2850d5bdd971">etc</dir>
+              <dir corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p011_wz03_dt.xml#d04989718-17fe-4891-a6d6-ac8343f80ecf" layer="1" place="within" staff="1" tstamp="0.5" xml:id="x7984a27e-a5c3-490a-bb85-2850d5bdd971">etc</dir>
+            </measure>
+            <measure n="4" right="invis" xml:id="x4b245d59-1083-4ec0-aeab-eb07c3dc6e8f">
+              <staff n="1" xml:id="x5f2114ea-a5c6-4497-ab04-dc6ca770864b">
+                <layer n="1" xml:id="x0d43b66e-a1b3-46cc-bc93-e3ddcf412e89">
+                  <mSpace xml:id="x4f4bbb32-d231-4e82-81ab-35c186070287"/>
+                </layer>
+              </staff>
             </measure>
           </section>
         </score>

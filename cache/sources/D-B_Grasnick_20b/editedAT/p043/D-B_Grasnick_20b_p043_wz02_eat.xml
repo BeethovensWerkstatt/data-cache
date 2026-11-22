@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="x4f99f378-2b3e-4378-a6dc-23e4bd569a23">
           <name xml:id="xd1b16da3-7f39-433d-b2cf-bb130c4c7d8a">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="xaf9cee1c-65be-41dc-bede-194f87c598d0">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-22" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -194,7 +194,14 @@
                   </note>
                   <beam corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p043_wz02_dt.xml#bf21906f6-3b5b-484f-b403-a50b42c6ec76 ../diplomaticTranscripts/D-B_Grasnick_20b_p043_wz02_dt.xml#bbaf7a652-e3b4-4eac-acfc-55f60b3164d9" xml:id="x287f9c22-7186-4c7d-880a-afc0f679015c">
                     <tuplet bracket.visible="false" endid="#x9603e54e-e488-4c7f-93e2-e0b858e1f7d1" num="6" num.format="count" numbase="4" startid="#x5afd78d4-ce66-4ffc-8b5a-d0b5f086abd8" xml:id="x5fa3ad29-8d59-4932-89c1-6fd782908fd2">
-                      <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p043_wz02_dt.xml#dfc6f0b38-a94b-4c6a-a13c-8e4f6f87505c" dur="16" oct="4" pname="e" stem.dir="down" xml:id="x5afd78d4-ce66-4ffc-8b5a-d0b5f086abd8"/>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p043_wz02_dt.xml#dfc6f0b38-a94b-4c6a-a13c-8e4f6f87505c" dur="8" oct="4" pname="e" stem.dir="down" xml:id="ox5afd78d4-ce66-4ffc-8b5a-d0b5f086abd8"/>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p043_wz02_dt.xml#dfc6f0b38-a94b-4c6a-a13c-8e4f6f87505c" dur="16" oct="4" pname="e" stem.dir="down" xml:id="x5afd78d4-ce66-4ffc-8b5a-d0b5f086abd8"/>
+                        </reg>
+                      </choice>
                       <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p043_wz02_dt.xml#de49cee43-544a-4e6d-8720-2d67088a9ab3" dur="16" oct="4" pname="c" stem.dir="down" xml:id="x47c387ac-9e10-4101-a5d9-9d9c48ae8480">
                         <accid accid="s" corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p043_wz02_dt.xml#d8a86d6d4-1464-4eb8-9f69-0565ae707bc8" xml:id="x1bf41ff4-4576-478b-bd4c-9a0102dbd9f9"/>
                       </note>

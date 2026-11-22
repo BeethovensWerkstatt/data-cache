@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="xe6a2160f-343b-4f5b-9f17-dbe244390393">
           <name xml:id="x1ab025fd-2643-4df5-9aac-519267100c22">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="x0e212dd1-a869-433f-b28f-e60ac8e089b6">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-22" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -202,13 +202,27 @@
               <staff n="1" xml:id="x6a25aebd-78ea-4c00-a315-14e5ce9abd3e">
                 <layer n="1" xml:id="x4167d911-2a66-45f7-8b64-dfe15e6e369a">
                   <beam corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#bfbe0f587-21aa-4050-888e-e137757609f7 ../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#b96bd714e-e60a-4060-9b60-ca45587a28d3 ../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#be49cb1e7-9d38-4b05-8cdf-f4ce9ee4ee20" xml:id="x9cb15c4f-889c-4c8c-a7e6-8fb5b42d8699">
-                    <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d8a7eeb95-be5b-4a59-9c0b-f6a0715aab5c" dur="8" oct="4" pname="d" stem.dir="down" xml:id="x922cfa31-7c28-4ec4-a609-a46ccbc16944"/>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d8a7eeb95-be5b-4a59-9c0b-f6a0715aab5c" dur="32" oct="4" pname="d" stem.dir="down" xml:id="ox922cfa31-7c28-4ec4-a609-a46ccbc16944"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d8a7eeb95-be5b-4a59-9c0b-f6a0715aab5c" dur="8" oct="4" pname="d" stem.dir="down" xml:id="x922cfa31-7c28-4ec4-a609-a46ccbc16944"/>
+                      </reg>
+                    </choice>
                     <rest corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#dbc84601e-c8b0-4386-ad85-7bb3f99664ed" dur="16" xml:id="xca09ac32-8cf8-4d69-8958-9b663b1fe7db"/>
                     <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d684ed670-d1ce-4ce3-92ab-9e7220f6335c" dur="32" oct="4" pname="a" stem.dir="down" xml:id="x7c037481-3ddd-4d30-9e1a-e678ff87c419"/>
                     <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d6533b95a-99c1-4251-9448-391c16ef2161" dur="32" oct="4" pname="f" stem.dir="down" xml:id="x58dd2d48-2297-4bfa-bdf2-8b7c34f5a169"/>
                   </beam>
                   <beam corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#ba026ba60-5148-4955-99f0-76f465ae4dad ../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#bbedc22a0-89e7-4ce7-89cc-be7f3d87c406 ../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#bd9d0525f-df8d-4cbb-8df2-cf9803208652" xml:id="x44e5ea30-ebc9-4b34-a64a-2dd7cd7a843f">
-                    <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#df692e9a2-71bb-47bf-8f89-fe9bd1ce4295" dur="8" oct="4" pname="d" stem.dir="down" xml:id="x4e634bd7-b2f4-41f4-8dd4-6f371d1f82ab"/>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#df692e9a2-71bb-47bf-8f89-fe9bd1ce4295" dur="16" oct="4" pname="d" stem.dir="down" xml:id="ox4e634bd7-b2f4-41f4-8dd4-6f371d1f82ab"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#df692e9a2-71bb-47bf-8f89-fe9bd1ce4295" dur="8" oct="4" pname="d" stem.dir="down" xml:id="x4e634bd7-b2f4-41f4-8dd4-6f371d1f82ab"/>
+                      </reg>
+                    </choice>
                     <rest corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d69705ffe-4c93-464a-b93a-24ee9dd64407" dur="16" xml:id="x77d949d8-4323-4a62-b02f-18fc0900312f"/>
                     <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d4b76a52c-1c05-4852-92d8-62d1eef94dfe" dur="32" oct="4" pname="a" stem.dir="down" xml:id="xb332558b-d669-4586-9633-1dbc7b52add2"/>
                     <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#dc2c6016d-2057-426a-8840-45c083cb7022" dur="32" oct="4" pname="f" stem.dir="down" xml:id="x52215b0a-adec-4029-9a8e-6921c9480cbb"/>
@@ -257,10 +271,26 @@
                   <beam corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#bd2fae2bb-3d08-42cf-805d-49169231f4e2 ../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#bd1191ef0-5ae6-4ba6-8a79-1eb06b01a27f ../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#b23e152ff-f7c0-4a8a-98dc-8e35d43634fa" xml:id="x3a3b2774-0328-4e33-9771-e41351474572">
                     <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d6b6d80ef-981f-44fd-8217-c1663eac1cbc" dur="8" oct="2" pname="d" stem.dir="up" xml:id="x46eef09b-0d5e-4e53-a8e0-6701a993faa7"/>
                     <rest corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d4ca7bde8-4c1c-4bc6-aaed-b5b50cabbbd4" dur="16" xml:id="x3ee83b2a-b070-4158-b644-7d9f32a9d33e"/>
-                    <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d96cf948a-6e35-40be-892e-0a5dd18f44f0" dur="32" oct="2" pname="a" stem.dir="up" xml:id="xe147879f-50bd-44b0-b740-af58514e0357"/>
-                    <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d2a0b14c5-f7a6-4d42-87a2-aa511182ea90" dur="32" oct="2" pname="f" stem.dir="up" xml:id="xa3d6e425-77b0-4431-b034-52e169beed80">
-                      <accid accid="s" corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d94344c8d-1a10-4c00-b75a-c1b91e4c94aa" xml:id="xcf7cbc81-6fea-478c-838a-2abaef4bd71d"/>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d96cf948a-6e35-40be-892e-0a5dd18f44f0" dur="8" oct="2" pname="a" stem.dir="up" xml:id="oxe147879f-50bd-44b0-b740-af58514e0357"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d96cf948a-6e35-40be-892e-0a5dd18f44f0" dur="32" oct="2" pname="a" stem.dir="up" xml:id="xe147879f-50bd-44b0-b740-af58514e0357"/>
+                      </reg>
+                    </choice>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d2a0b14c5-f7a6-4d42-87a2-aa511182ea90" dur="8" oct="2" pname="f" stem.dir="up" xml:id="oxa3d6e425-77b0-4431-b034-52e169beed80">
+                          <accid accid="s" corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d94344c8d-1a10-4c00-b75a-c1b91e4c94aa" xml:id="oxcf7cbc81-6fea-478c-838a-2abaef4bd71d"/>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d2a0b14c5-f7a6-4d42-87a2-aa511182ea90" dur="32" oct="2" pname="f" stem.dir="up" xml:id="xa3d6e425-77b0-4431-b034-52e169beed80">
+                          <accid accid="s" corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d94344c8d-1a10-4c00-b75a-c1b91e4c94aa" xml:id="xcf7cbc81-6fea-478c-838a-2abaef4bd71d"/>
+                        </note>
+                      </reg>
+                    </choice>
                   </beam>
                   <space dur="4" xml:id="x9b32d358-2d6a-4c5e-a774-ef809b83abc5"/>
                 </layer>
@@ -289,7 +319,14 @@
               <staff n="2" xml:id="x9dc1d6ac-2a20-4b1a-af9b-dfeec542468f">
                 <layer n="1" xml:id="x394304fe-d422-4b5b-b66d-98fc4d0369af">
                   <beam corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#b69a34787-f52d-4a87-a864-f291e69795ab ../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#bcb50dd54-e71b-47f4-8694-27c909818430 ../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#b3ba3a67e-c485-4a0b-8f44-5fdba4257501" xml:id="xf1345b02-ff0d-4900-8d4b-03776b2fc266">
-                    <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d05e95c34-8ad6-42da-a06f-a955d27e7535" dur="8" oct="2" pname="d" stem.dir="down" xml:id="x374a0019-f9a3-4aff-8088-d5303bda37a7"/>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d05e95c34-8ad6-42da-a06f-a955d27e7535" dur="16" oct="2" pname="d" stem.dir="down" xml:id="ox374a0019-f9a3-4aff-8088-d5303bda37a7"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d05e95c34-8ad6-42da-a06f-a955d27e7535" dur="8" oct="2" pname="d" stem.dir="down" xml:id="x374a0019-f9a3-4aff-8088-d5303bda37a7"/>
+                      </reg>
+                    </choice>
                     <rest corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d7f715acd-80b9-4159-970e-8847f86eb9b7" dur="16" xml:id="xaad03443-5e59-4de4-8f9d-192266029d8a"/>
                     <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d5ec72d05-9e3e-4b73-be68-fb79c6df29c6" dur="32" oct="2" pname="b" stem.dir="down" xml:id="x39a62df6-1467-42a6-9be6-0f2aedbf59fd">
                       <supplied resp="#bw">
@@ -299,7 +336,14 @@
                     <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d26e2f2b4-a13f-4a26-811d-0125259604b4" dur="32" oct="2" pname="g" stem.dir="down" xml:id="xfca33a11-2f26-4c03-baea-1d14c189f957"/>
                   </beam>
                   <beam corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#b4f18be0b-4ef2-4f8b-9880-6ba70b0f45ed ../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#b1260eca6-44cb-4efa-816f-f4a2f637995c" xml:id="xdc733dd6-7b4e-45d6-8ff8-b71958259084">
-                    <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d8c8c50a6-f770-484b-b6e7-c90b137a371f" dur="8" oct="2" pname="d" stem.dir="down" xml:id="x1166e68b-6235-4ca4-a4d3-b444bd559eb7"/>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d8c8c50a6-f770-484b-b6e7-c90b137a371f" dur="16" oct="2" pname="d" stem.dir="down" xml:id="ox1166e68b-6235-4ca4-a4d3-b444bd559eb7"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d8c8c50a6-f770-484b-b6e7-c90b137a371f" dur="8" oct="2" pname="d" stem.dir="down" xml:id="x1166e68b-6235-4ca4-a4d3-b444bd559eb7"/>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/D-B_Grasnick_20b_p044_wz05_dt.xml#d7ec1c4fb-0a8f-43d4-852f-1df6cabfaa3d" dur="16" oct="2" pname="b" stem.dir="down" xml:id="xbd7980aa-74ce-487d-b584-507678e5cbdf">
                       <supplied resp="#bw">
                         <accid accid.ges="f" xml:id="xdbb76cdc-f5c3-4947-a8a9-7fc12aa31834"/>

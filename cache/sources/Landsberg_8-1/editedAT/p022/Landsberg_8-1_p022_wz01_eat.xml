@@ -32,7 +32,7 @@
         <application type="plugin" version="4.0.0" xml:id="xaa5b8bca-dbac-4328-8d41-454b297ea26b">
           <name xml:id="x37b63e71-22ba-4108-8697-4a6da508c434">Sibelius to MEI 4 Exporter (4.0.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="x1f6d0ebc-31da-4980-9dd1-518942274933">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-22" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -328,7 +328,7 @@
               </staff>
               <dynam corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#dcbd74460-6418-467c-a76b-6d2bde4f93be" layer="1" place="below" staff="1" tstamp="1.5" xml:id="x70469dfb-a20f-4f91-9bfe-535477e56cc7">cresc.</dynam>
             </measure>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#dff0aab24-5961-4f9b-b4b2-761c34f3ee4b" n="12" xml:id="x55c087ee-ad3c-4966-bd1c-1cb9021e3f1c">
+            <measure n="12" xml:id="x55c087ee-ad3c-4966-bd1c-1cb9021e3f1c">
               <staff n="1" xml:id="x933e698f-7b32-435b-8a39-00fa2ec21352">
                 <layer n="1" xml:id="x04e4816c-fc12-481c-ae08-66a706f985a8">
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#d5ce196a3-9fc1-4acd-892b-9bb5fb962329" dur="8" oct="4" pname="a" stem.dir="down" xml:id="x2ba14df1-e78b-4771-9eac-674d5ed83148">
@@ -342,7 +342,7 @@
               </staff>
             </measure>
             <sb corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#s791252e8-dff2-42ae-a16e-d6d37a7e4c5d" xml:id="s7ef96254-85a1-4955-86e7-6676be2eb13e"/>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#d324e40ab-2e77-4112-ae17-e78d3e8a61be" n="13" xml:id="xe11e7ccb-2813-42ef-8512-3624c0d39228">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#d324e40ab-2e77-4112-ae17-e78d3e8a61be ../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#d1b8594c8-4dff-4919-811d-53f524ef4229" n="13" xml:id="xe11e7ccb-2813-42ef-8512-3624c0d39228">
               <staff n="1" xml:id="x4a5fc13f-6468-4ba8-b30b-8a6090e7505c">
                 <layer n="1" xml:id="xaca14192-ee27-4e7b-977a-6e2d697be40c">
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#ddedbf598-80e3-40cb-8a62-11f30222fafb" dur="2" oct="6" pname="e" stem.dir="up" xml:id="xad1460a9-f652-41b5-9f4e-f62ed0b8b704"/>
@@ -747,7 +747,7 @@
               </staff>
               <tie corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#d4b557d40-6a75-4149-83ec-07d9032940cc" curvedir="above" endid="#xb84b204d-8838-409b-b15d-2fd3f5714a48" startid="#xc285ccbb-a1de-46ff-a331-39eebab597c2" xml:id="x322a82bf-5cf8-4428-b8ad-13fa7a59604e"/>
             </measure>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#de4ea80cb-fa3e-4d4f-9689-d70ab479311c ../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#d71fb917e-07d3-4ee8-8467-af47ed561bef" n="33" xml:id="x169b357e-fc44-47d3-a01d-c37f49100e58">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#de4ea80cb-fa3e-4d4f-9689-d70ab479311c" n="33" xml:id="x169b357e-fc44-47d3-a01d-c37f49100e58">
               <staff n="1" xml:id="x70561750-1b36-464e-b875-289b2464b6bd">
                 <layer n="1" xml:id="x535fd379-800d-4952-8c2a-13f086fd2dc5">
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#d2671fe5f-5732-48b7-bbf4-aa784077d9b9" dur="8" oct="6" pname="d" stem.dir="down" xml:id="xb84b204d-8838-409b-b15d-2fd3f5714a48"/>
@@ -762,7 +762,7 @@
               </staff>
             </measure>
             <sb corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#seb987826-9ffe-45c3-b244-20142ee18b0d" xml:id="s39682944-328f-49ac-bbb0-798c6bb59913"/>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#d8a703b40-a192-4192-ba1a-e5911c3250a0" n="34" xml:id="x3998cafc-b2a4-476f-af02-e4db7b2d4154">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#d8a703b40-a192-4192-ba1a-e5911c3250a0 ../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#d991725e7-3326-4a32-a04f-0e0a484d3ec8" n="34" xml:id="x3998cafc-b2a4-476f-af02-e4db7b2d4154">
               <staff n="1" xml:id="x2284afd0-6f3e-4578-bf4c-97909949a5e8">
                 <layer n="1" xml:id="x6a3b8e29-aca3-472d-99d2-7c59ef0fc90d">
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p020_wz03_dt.xml#d428e881d-6710-44d3-bfeb-63a04caffc2a" dur="4" oct="5" pname="a" stem.dir="down" xml:id="xda6b398d-3ba3-4659-bd18-68445d50d5d0"/>
@@ -920,7 +920,7 @@
             <pb corresp="../Landsberg_8-1.xml#s2fb66137-b0c8-42a1-a33f-3b7e24d43d5f" xml:id="pcc624e7c-fc10-45b4-aec0-7fc1cf73649c"/>
             <annot class="#bw_writingZoneBegin" corresp="../Landsberg_8-1.xml#g1e3c729d-e0b3-4909-ae50-6d0ecd9e3220" xml:id="be27cec7f-b322-448a-9324-d9e843cdfe20"/>
             <sb corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#s9bebbd20-5126-4bbf-b28a-74e7bae1b97b" xml:id="s8df3455e-c8a0-4fcd-adf6-7e696094b74a"/>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d46af0d2c-be75-444f-94a5-bde440db0c4c" n="42" xml:id="xaea5c527-2e53-4afb-ada5-fc2149631071">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d46af0d2c-be75-444f-94a5-bde440db0c4c ../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d0f50a935-f128-4ad7-9cd7-0b5124540bce" n="42" xml:id="xaea5c527-2e53-4afb-ada5-fc2149631071">
               <staff n="1" xml:id="xebef69c8-9090-4cdc-95a4-8e5626abc3b4">
                 <layer n="1" xml:id="x2cca6f21-0baf-49ce-b123-2bf9e514e8a5">
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#de9c265a8-33fc-41fe-b500-665e47457e29" dur="4" oct="4" pname="a" stem.dir="down" xml:id="x9b31b9bc-5e3a-4941-8739-6595766a1384"/>
@@ -1028,7 +1028,7 @@
                 </layer>
               </staff>
             </measure>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d30cae210-4f53-4647-99c1-71715517a776 ../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#dac7692e5-ae91-4656-b400-bfecbb0ad364" n="48" xml:id="x3ef173c8-cc40-44b1-ad6e-48b3ec45a6dc">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d30cae210-4f53-4647-99c1-71715517a776" n="48" xml:id="x3ef173c8-cc40-44b1-ad6e-48b3ec45a6dc">
               <staff n="1" xml:id="xa1d8bf89-540d-4ab8-a1a1-9af1ec0cda6f">
                 <layer n="1" xml:id="xbdb9d902-06b1-4df8-98be-ced055b8a8e5">
                   <rest corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#db1910108-0e96-421a-ae63-9fe6c37b3234" dur="16" xml:id="x1dc97919-fa1a-4100-a2b2-69b00fa1a246"/>
@@ -1053,7 +1053,7 @@
               </staff>
             </measure>
             <sb corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#sf7bb2ca4-9ead-465c-ac42-aa493e48c58e" xml:id="s8e2140ad-def2-4370-8319-4c2c32fde5bb"/>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#dc0663ff5-7b7d-4892-b0d6-707f2fa58d4e" n="49" xml:id="xe9b9b2c3-ce69-4d38-b2f4-9f02705382a6">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#dc0663ff5-7b7d-4892-b0d6-707f2fa58d4e ../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d96bce240-4fa4-41ef-8847-a3bf3efea30a" n="49" xml:id="xe9b9b2c3-ce69-4d38-b2f4-9f02705382a6">
               <staff n="1" xml:id="xee31b432-60b9-4f6d-9fda-5547fe41fbf5">
                 <layer n="1" xml:id="x1a8e3d41-7bb8-4371-9da6-b3efb531b5d3">
                   <rest corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d06fcfb71-2242-4266-84c9-1ad16a2fefe7" dur="16" xml:id="xe9e0463f-ed0e-4aa6-a697-437172fff7cb"/>
@@ -1187,7 +1187,7 @@
               </staff>
               <tie corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#db2714e2b-5b09-4ae5-b475-e30409c6db8f" curvedir="above" endid="#xf4c9f66f-d279-4492-8ecf-1dc1bb359902" startid="#xf805ea5a-f258-4ada-8119-06120cec7501" xml:id="x59c2e738-ccbf-444f-aaf0-c54ffaefeab8"/>
             </measure>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#deb8b8415-1c23-4770-94fb-93d1513c00ab ../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d785217f6-540b-4a0e-b783-83a439cd2847" n="54" xml:id="x49cd8e9a-2c4f-4123-b5ac-d16979e79e50">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#deb8b8415-1c23-4770-94fb-93d1513c00ab" n="54" xml:id="x49cd8e9a-2c4f-4123-b5ac-d16979e79e50">
               <staff n="1" xml:id="x78ac2625-1736-49a1-ad63-b35df8248b3d">
                 <layer n="1" xml:id="x166afed1-0e07-41b4-b60a-a5ece4fe12bd">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#bb4324336-4041-40ee-ae5a-1910c801628f" xml:id="xe330d4b8-c042-4360-8002-9262b512b91f">
@@ -1212,7 +1212,7 @@
               </staff>
             </measure>
             <sb corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#s02ac76b1-7e3c-4a91-b6d5-8185defcd601" xml:id="s57e9b861-0f71-4972-b0a3-6dde208c12f2"/>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#dac6c1d16-7f37-45fb-bb04-96ba2d0fc6be" n="55" xml:id="x41904baf-39c8-4e03-8c1c-002dc8b7f8dc">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#dac6c1d16-7f37-45fb-bb04-96ba2d0fc6be ../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d5a81c2b4-4464-4724-88a7-e35a4f5d250c" n="55" xml:id="x41904baf-39c8-4e03-8c1c-002dc8b7f8dc">
               <staff n="1" xml:id="x01c88b6d-ea24-4044-9f37-93416064d98a">
                 <layer n="1" xml:id="xd1f5cb97-b89e-496b-97e2-ffe23c8c3e18">
                   <space dur="2" xml:id="xa2e63542-f5f7-4bc6-aa79-8b2b2ce9c210"/>
@@ -1388,7 +1388,7 @@
               </staff>
               <dynam corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#da99e2fae-745a-44bd-a829-af4a9829c2a6" layer="1" place="below" staff="1" tstamp="1" xml:id="x110b80f6-3157-4d53-9d65-c7f0178e724d">ff</dynam>
             </measure>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#de196f86c-0046-4c2f-9bd0-ddb505675070 ../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d4b929cd0-f503-4c4d-8dbc-9b5ccd1c3a75" n="61" xml:id="xfdeb41ad-766f-45e0-ae9c-ed479b401087">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#de196f86c-0046-4c2f-9bd0-ddb505675070" n="61" xml:id="xfdeb41ad-766f-45e0-ae9c-ed479b401087">
               <staff n="1" xml:id="xc25db8d4-7213-42a9-8bae-a2376456afad">
                 <layer n="1" xml:id="xb1b5397d-d1b3-4daa-9a6c-616f2a62a232">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#b04d4553d-26a6-47a5-97ba-5a367e096159" xml:id="x1947a07e-24cf-4d60-b45d-0a1e0b6bc969">
@@ -1410,7 +1410,7 @@
               </staff>
             </measure>
             <sb corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#s32da35a2-a498-4909-96d6-8aa4b52dc3a1" xml:id="s12412aee-152b-4e29-a516-630c7ca61820"/>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d4b18c32f-dc95-4c43-8efc-e070e079db1a" n="62" xml:id="x83cef795-04fc-4477-8afe-c33608418325">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d4b18c32f-dc95-4c43-8efc-e070e079db1a ../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d508ef34b-a73a-4cd9-af86-d3ff4476ab5a" n="62" xml:id="x83cef795-04fc-4477-8afe-c33608418325">
               <staff n="1" xml:id="xb0490630-e7e9-4c08-9321-f7801c2a4f12">
                 <layer n="1" xml:id="x257de5f3-50f2-40a2-a7f6-e85e4c1f4a20">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#b247ec2b1-c342-47d3-b24a-571fe893cac8" xml:id="x371417e2-37ed-4d39-b4a2-0855aa7462db">
@@ -1651,7 +1651,7 @@
                 </layer>
               </staff>
             </measure>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#x18f87ff5-6481-4bb4-a235-1daef5b64b6e ../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d7d6e5bbe-7883-46f3-82d9-1f2d8762cc96" n="69" xml:id="x60b14198-fef1-4b6c-abaf-0b41f970505d">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#x18f87ff5-6481-4bb4-a235-1daef5b64b6e" n="69" xml:id="x60b14198-fef1-4b6c-abaf-0b41f970505d">
               <staff n="1" xml:id="x590a1a02-6973-47c5-84d3-a9a1c5aed468">
                 <layer n="1" xml:id="x911382d1-f44d-477d-b7dc-fe561f9dae50">
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d29089e94-166a-4712-a731-a73bf10d4771" dur="8" oct="6" pname="c" stem.dir="up" xml:id="xe211d325-fd54-49c9-a71f-0c93d3a77782">
@@ -1689,7 +1689,7 @@
               </staff>
             </measure>
             <sb corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#sfbefd24d-0952-44ca-8596-fe40d3d2cc17" xml:id="s36a7fc72-19bf-4c98-8985-b57330523752"/>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d5bbbbca9-79f6-4771-90b4-b05fc261b7c9" n="70" xml:id="x7f6505d1-6e63-4a7c-985a-cd97ba10ac38">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d5bbbbca9-79f6-4771-90b4-b05fc261b7c9 ../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d2ae8cf3b-d5c4-410f-a69e-93c69a0de0f8" n="70" xml:id="x7f6505d1-6e63-4a7c-985a-cd97ba10ac38">
               <staff n="1" xml:id="xc3435876-df03-459c-b90f-1c6749e47224">
                 <layer n="1" xml:id="xabab2820-28da-4ebf-b64a-12e2f612e0fa">
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#dc2799683-ddc7-4c40-bec4-2bc049082dc2" dur="8" oct="6" pname="e" stem.dir="up" xml:id="x49a48735-066f-459a-b3b7-6cb7a0030ad1">
@@ -1889,7 +1889,7 @@
               </staff>
               <tie corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d3e8e145c-e27c-4db1-9eec-a553be413b7c" curvedir="above" endid="#x4a00ef87-81bf-4f79-a708-75cba41fdba8" startid="#x7a5d3f8f-0be1-4277-9010-9e92be7da8bd" xml:id="xea9b31ac-0d6c-4c3f-aaf3-95346eeee9e0"/>
             </measure>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d50ea1c82-9ae6-4011-8e92-083569823df8 ../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d5c5076c9-eb2b-4143-8a22-85bc5fea0c42" n="76" xml:id="x9b2a0f25-66cb-4365-b558-0e6ea2f30cfa">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d50ea1c82-9ae6-4011-8e92-083569823df8" n="76" xml:id="x9b2a0f25-66cb-4365-b558-0e6ea2f30cfa">
               <staff n="1" xml:id="x1ecdb218-158b-4cf4-ba3e-38d91cf1c4b3">
                 <layer n="1" xml:id="xc08eef75-0bdc-475c-9762-90d3298a3a7a">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#b2fad4119-7f09-47d6-99a0-1b8d91a28189 ../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#b98a217fa-ca86-4b56-9363-9e11b1a6776b" xml:id="xfefaf6f8-cf3d-4c7c-a439-fa20728940c4">
@@ -1919,7 +1919,7 @@
               </staff>
             </measure>
             <sb corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#s117822a2-6a79-4d10-9836-e93268a7b9cc" xml:id="s3a546118-47d4-442d-adc5-667e382d2f6d"/>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d686baed0-c0f9-4c2b-a822-a7894810465e" n="77" xml:id="x18e21f58-60b6-43a0-bcba-88ec3d902c6c">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d686baed0-c0f9-4c2b-a822-a7894810465e ../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#dd8179a48-7057-4cb5-8527-18d828ef67ed" n="77" xml:id="x18e21f58-60b6-43a0-bcba-88ec3d902c6c">
               <staff n="1" xml:id="xe26b65d0-2b32-4193-9ec9-788b4cfe5c96">
                 <layer n="1" xml:id="x45fb92e7-a6ef-4cd4-9f53-00b1e0d7108e">
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p021_wz01_dt.xml#d3c28ad57-8c10-4c3b-a50f-f9a0c4cf5492" dur="4" oct="5" pname="d" stem.dir="down" xml:id="xf884386a-e9eb-42e1-9ab1-5b402eac8b4a">
@@ -2104,7 +2104,7 @@
                 </staffDef>
               </staffGrp>
             </scoreDef>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d1b9d3428-f456-4a93-9d9e-fffe268fc003" n="85" xml:id="x3b1e3360-11be-4b31-9655-bb0d08f6d2da">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d1b9d3428-f456-4a93-9d9e-fffe268fc003 ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d334fab32-c68c-4c8c-afeb-87f134ba1e37" n="85" xml:id="x3b1e3360-11be-4b31-9655-bb0d08f6d2da">
               <staff n="1" xml:id="xcb8a6349-acab-4db4-941a-56aa98070d0a">
                 <layer n="1" xml:id="xadd0d968-a521-4eea-9140-85774c641909">
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d1045d053-fd86-414f-a48f-5c03f8c8fed6" dur="2" oct="5" pname="f" stem.dir="up" xml:id="x454441f9-d589-403b-8173-afb8c53f2e33"/>
@@ -2135,7 +2135,7 @@
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#bba69407f-8a75-43c6-91e7-284516b729ae ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#bade3d7a8-60e4-4bec-babf-e19f96dd03e0" xml:id="xcfbbc7c2-ec4f-48ca-b458-31545550a9f3">
                     <choice>
                       <orig>
-                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d2d654721-8663-464d-aae4-907792665b62" dur="16" oct="4" pname="e" stem.dir="up" xml:id="o40c4149c-125a-426e-be4d-4f5e44350316"/>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d2d654721-8663-464d-aae4-907792665b62" dur="16" oct="4" pname="e" stem.dir="up" xml:id="oxf33fbaec-5a8f-408e-b6f6-ed5256b84ccf"/>
                       </orig>
                       <reg resp="#bw">
                         <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d2d654721-8663-464d-aae4-907792665b62" dur="16" oct="4" pname="f" stem.dir="up" xml:id="xf33fbaec-5a8f-408e-b6f6-ed5256b84ccf"/>
@@ -2143,7 +2143,7 @@
                     </choice>
                     <choice>
                       <orig>
-                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d5ceddb16-b5f9-41dc-984f-7024ecc76981" dur="16" oct="4" pname="f" stem.dir="up" xml:id="oe2dc5b3f-0040-4221-859e-1147d89b9b45"/>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d5ceddb16-b5f9-41dc-984f-7024ecc76981" dur="16" oct="4" pname="f" stem.dir="up" xml:id="ox543e84c4-6151-4828-b738-d16da44024a2"/>
                       </orig>
                       <reg resp="#bw">
                         <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d5ceddb16-b5f9-41dc-984f-7024ecc76981" dur="16" oct="4" pname="g" stem.dir="up" xml:id="x543e84c4-6151-4828-b738-d16da44024a2"/>
@@ -2151,7 +2151,7 @@
                     </choice>
                     <choice>
                       <orig>
-                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d021b643f-e2d1-474a-8dff-90e0a0d4ecea" dur="16" oct="4" pname="e" stem.dir="up" xml:id="oc86075ec-afb5-4cd1-bd20-8cf67ad74b8c"/>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d021b643f-e2d1-474a-8dff-90e0a0d4ecea" dur="16" oct="4" pname="e" stem.dir="up" xml:id="ox8a80207e-9a61-4d77-84a4-017fbf33aef6"/>
                       </orig>
                       <reg resp="#bw">
                         <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d021b643f-e2d1-474a-8dff-90e0a0d4ecea" dur="16" oct="4" pname="f" stem.dir="up" xml:id="x8a80207e-9a61-4d77-84a4-017fbf33aef6"/>
@@ -2203,7 +2203,14 @@
                 </layer>
                 <layer n="2" xml:id="x17105779-33f7-41af-a1ce-9282353fd7a0">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b969abac5-765d-43ea-a4f0-6861cd0d2e02 ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b66baf05b-3b6d-4a1a-af2e-3b91e3802f98" xml:id="xb8657832-2bbc-492b-ac28-c99e279e6489">
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#deb09d1a0-903c-45d0-bc9e-39d54c9e07c1" dur="16" oct="4" pname="d" stem.dir="down" xml:id="xa01b7346-ec77-4b70-8dd8-e63bb3387714"/>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#deb09d1a0-903c-45d0-bc9e-39d54c9e07c1" dur="8" oct="4" pname="d" stem.dir="down" xml:id="oxa01b7346-ec77-4b70-8dd8-e63bb3387714"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#deb09d1a0-903c-45d0-bc9e-39d54c9e07c1" dur="16" oct="4" pname="d" stem.dir="down" xml:id="xa01b7346-ec77-4b70-8dd8-e63bb3387714"/>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d211c3552-5c44-47fd-8de7-7b4b8b9d6772" dur="16" oct="3" pname="b" stem.dir="down" xml:id="xc70b5e4d-1f10-43d6-9289-04e314bbc431">
                       <accid accid="f" corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dfe859a5c-99dd-47d0-a444-a28114cc400e" func="caution" xml:id="xaef1af6d-7728-46f7-83e2-f68fcf0b105d"/>
                     </note>
@@ -2240,11 +2247,18 @@
                 <layer n="1" xml:id="x2f80e5ef-a785-48fc-8987-ebaa59761f6c">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#bd066affa-0586-4c58-84d2-5e73744332d9 ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#bdc28731f-1478-4022-8aa2-6f3cc13314b3 ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#bf32444a9-efd2-4903-b398-7a22c5d9a7bc" xml:id="x7c4796fb-fde2-45ad-8411-61ea5e403804">
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dd838c6fe-54d1-4dac-b6ed-f54672e06d06" dur="8" oct="5" pname="d" stem.dir="up" xml:id="x95c8edd1-2b2c-44e4-a177-e3ce3277269e"/>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d9ba24839-6935-42ad-ba75-7d929880ab49" dur="16" oct="5" pname="d" stem.dir="up" xml:id="x1d019898-4d4a-4337-8a4a-d6e309c1758c">
-                      <supplied resp="#bw">
-                        <dot xml:id="d5dcfdc40-8134-4be9-a5ae-2f4e8c78ed4e"/>
-                      </supplied>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d9ba24839-6935-42ad-ba75-7d929880ab49" dur="32" oct="5" pname="d" stem.dir="up" xml:id="ox1d019898-4d4a-4337-8a4a-d6e309c1758c"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d9ba24839-6935-42ad-ba75-7d929880ab49" dur="16" oct="5" pname="d" stem.dir="up" xml:id="x1d019898-4d4a-4337-8a4a-d6e309c1758c">
+                          <supplied resp="#bw">
+                            <dot xml:id="d5dcfdc40-8134-4be9-a5ae-2f4e8c78ed4e"/>
+                          </supplied>
+                        </note>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#ddf14cec8-663b-44a7-aa57-b7317f029175" dur="32" oct="5" pname="c" stem.dir="up" xml:id="x9786136c-fde4-4201-b5b4-6a2e368bccbb"/>
                   </beam>
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d2dfb93ee-f9e7-4875-a5c6-ea5a9cf954be" dur="4" oct="5" pname="c" stem.dir="up" xml:id="xdcba6793-10c8-409e-86ee-38f14fdc084c"/>
@@ -2277,11 +2291,34 @@
                   <space dur="16" xml:id="x1d6a44e3-ae6d-4da2-9bd5-a276a253c712"/>
                   <supplied resp="#bw">
                     <beam xml:id="x7812c10a-46b9-4e40-9e2c-1e33963539db">
-                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6fdc5622-2007-47c0-9687-ccf623d3546b" dur="16" oct="2" pname="b" stem.dir="down" xml:id="xbf5ebd4b-e118-4035-a2cd-3484db762927">
-                        <accid accid.ges="f" xml:id="xcac35533-0a7d-41fb-a978-32eb59963160"/>
-                      </note>
-                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d5d2d3394-6740-437b-a788-8f98464e781e" dur="16" oct="3" pname="c" stem.dir="down" xml:id="xbadf269e-2e77-410f-a17e-298b73a10530"/>
-                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d93b89951-95e3-4857-94c2-87e6b235dbab" dur="16" oct="3" pname="d" stem.dir="down" xml:id="xea5d8db3-061c-4fd6-ad9e-84b0f78a48a6"/>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6fdc5622-2007-47c0-9687-ccf623d3546b" dur="4" oct="2" pname="b" stem.dir="down" xml:id="oxbf5ebd4b-e118-4035-a2cd-3484db762927">
+                            <accid accid.ges="f" xml:id="oxcac35533-0a7d-41fb-a978-32eb59963160"/>
+                          </note>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6fdc5622-2007-47c0-9687-ccf623d3546b" dur="16" oct="2" pname="b" stem.dir="down" xml:id="xbf5ebd4b-e118-4035-a2cd-3484db762927">
+                            <accid accid.ges="f" xml:id="xcac35533-0a7d-41fb-a978-32eb59963160"/>
+                          </note>
+                        </reg>
+                      </choice>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d5d2d3394-6740-437b-a788-8f98464e781e" dur="4" oct="3" pname="c" stem.dir="down" xml:id="oxbadf269e-2e77-410f-a17e-298b73a10530"/>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d5d2d3394-6740-437b-a788-8f98464e781e" dur="16" oct="3" pname="c" stem.dir="down" xml:id="xbadf269e-2e77-410f-a17e-298b73a10530"/>
+                        </reg>
+                      </choice>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d93b89951-95e3-4857-94c2-87e6b235dbab" dur="4" oct="3" pname="d" stem.dir="down" xml:id="oxea5d8db3-061c-4fd6-ad9e-84b0f78a48a6"/>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d93b89951-95e3-4857-94c2-87e6b235dbab" dur="16" oct="3" pname="d" stem.dir="down" xml:id="xea5d8db3-061c-4fd6-ad9e-84b0f78a48a6"/>
+                        </reg>
+                      </choice>
                     </beam>
                   </supplied>
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b296f9221-df3b-484f-8314-e5571780796d ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b3dcb4f4d-7608-4a3d-9fff-85036cfea7fa" xml:id="x185c97e1-cbb9-460c-bf3d-3d5834aa9659">
@@ -2301,11 +2338,22 @@
               <staff n="1" xml:id="xccdba6dd-8618-49fe-9ef9-ce42b9f9c1c1">
                 <layer n="1" xml:id="x03809c02-99e0-4c16-8a4a-fc48c1ec9b7b">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#ba849a047-3d07-4e69-8ccf-a2c935a99b59 ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#be0563960-4985-49f8-b07c-997173698a77" xml:id="x9db5274c-0c31-4008-97b4-bb3a0f1f5e5c">
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d56bff7e2-b766-4853-89f4-29fe59d37a03" dur="16" oct="6" pname="e" stem.dir="down" xml:id="x6118e2cf-c3d9-4f52-a266-85bd45ec8d48">
-                      <supplied resp="#bw">
-                        <accid accid.ges="f" xml:id="xda09e90b-be00-469a-87f5-f24919b4ddf4"/>
-                      </supplied>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d56bff7e2-b766-4853-89f4-29fe59d37a03" dur="8" oct="6" pname="e" stem.dir="down" xml:id="ox6118e2cf-c3d9-4f52-a266-85bd45ec8d48">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="oxda09e90b-be00-469a-87f5-f24919b4ddf4"/>
+                          </supplied>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d56bff7e2-b766-4853-89f4-29fe59d37a03" dur="16" oct="6" pname="e" stem.dir="down" xml:id="x6118e2cf-c3d9-4f52-a266-85bd45ec8d48">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="xda09e90b-be00-469a-87f5-f24919b4ddf4"/>
+                          </supplied>
+                        </note>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d054f3826-d083-4b72-9e0a-b0fbdb852cdc" dur="16" oct="6" pname="d" stem.dir="down" xml:id="x6a19d34d-4944-435d-981d-69cd5917b7ea"/>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d4a2907ae-3312-4076-a19b-6add9d789cd9" dur="16" oct="6" pname="c" stem.dir="down" xml:id="xfe203370-c6de-41f6-9501-7ae087aacb0f"/>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dea346c80-aa06-41f4-92dd-5571c7c99431" dur="16" oct="5" pname="b" stem.dir="down" xml:id="xed9adbf3-403a-4fda-b224-5855803e079a">
@@ -2315,9 +2363,30 @@
                     </note>
                   </beam>
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b229a3229-3278-4b81-aa6d-df43bec1258b" xml:id="xe4dbe090-4056-4d53-8a19-5b31c66ab42e">
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d99f6a175-8e37-47bf-b8e6-d623df19fa74" dur="16" oct="5" pname="a" stem.dir="down" xml:id="xef7bf8cb-0e07-48de-9001-aca8235a3638"/>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d0aa67b20-bcb6-4c00-8908-27a2cae95e47" dur="16" oct="5" pname="g" stem.dir="down" xml:id="x131c1a50-5562-4475-83a8-2e276ffe5fb3"/>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dca11c803-f58a-4020-a017-915cff01e805" dur="16" oct="5" pname="f" stem.dir="down" xml:id="xa1319a97-0c0f-4f1c-aa90-04ad5451bc25"/>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d99f6a175-8e37-47bf-b8e6-d623df19fa74" dur="8" oct="5" pname="a" stem.dir="down" xml:id="oxef7bf8cb-0e07-48de-9001-aca8235a3638"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d99f6a175-8e37-47bf-b8e6-d623df19fa74" dur="16" oct="5" pname="a" stem.dir="down" xml:id="xef7bf8cb-0e07-48de-9001-aca8235a3638"/>
+                      </reg>
+                    </choice>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d0aa67b20-bcb6-4c00-8908-27a2cae95e47" dur="8" oct="5" pname="g" stem.dir="down" xml:id="ox131c1a50-5562-4475-83a8-2e276ffe5fb3"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d0aa67b20-bcb6-4c00-8908-27a2cae95e47" dur="16" oct="5" pname="g" stem.dir="down" xml:id="x131c1a50-5562-4475-83a8-2e276ffe5fb3"/>
+                      </reg>
+                    </choice>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dca11c803-f58a-4020-a017-915cff01e805" dur="8" oct="5" pname="f" stem.dir="down" xml:id="oxa1319a97-0c0f-4f1c-aa90-04ad5451bc25"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dca11c803-f58a-4020-a017-915cff01e805" dur="16" oct="5" pname="f" stem.dir="down" xml:id="xa1319a97-0c0f-4f1c-aa90-04ad5451bc25"/>
+                      </reg>
+                    </choice>
                     <supplied resp="#bw">
                       <note dur="16" oct="5" pname="e" stem.dir="down" xml:id="xa7fc0318-651f-426e-94bf-a3a445299410">
                         <accid accid.ges="f" xml:id="xc4bfc192-b906-4ebc-9c6a-815553242f10"/>
@@ -2329,11 +2398,22 @@
               <staff n="2" xml:id="x01cdafbb-b53c-4f42-94cb-a132699e06db">
                 <layer n="1" xml:id="xbf533807-5ba1-4255-a542-84b392c89216">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b72bb6be3-b2ac-4d21-b710-ec3e5019e808 ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b37ab508a-e433-40c1-90d9-68cf004e5b22" xml:id="x4882677f-d4cb-4e2d-8be3-24374627c516">
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d32c6200e-9caa-42e0-acb7-0e0c370ec7d7" dur="16" oct="3" pname="b" stem.dir="down" xml:id="xc6aded43-902b-4854-ab67-6c892b2cd515">
-                      <supplied resp="#bw">
-                        <accid accid.ges="f" xml:id="x68a2aeb1-957e-4a8a-8420-326b6a8670b8"/>
-                      </supplied>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d32c6200e-9caa-42e0-acb7-0e0c370ec7d7" dur="8" oct="3" pname="b" stem.dir="down" xml:id="oxc6aded43-902b-4854-ab67-6c892b2cd515">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="ox68a2aeb1-957e-4a8a-8420-326b6a8670b8"/>
+                          </supplied>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d32c6200e-9caa-42e0-acb7-0e0c370ec7d7" dur="16" oct="3" pname="b" stem.dir="down" xml:id="xc6aded43-902b-4854-ab67-6c892b2cd515">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="x68a2aeb1-957e-4a8a-8420-326b6a8670b8"/>
+                          </supplied>
+                        </note>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#df5e7688a-a62b-4953-948d-362f6c086554" dur="16" oct="3" pname="b" stem.dir="down" xml:id="x61b46781-af2b-432d-a8b5-af90443d0540">
                       <supplied resp="#bw">
                         <accid accid.ges="f" xml:id="xafb2f71e-0153-4922-8000-1f897d9be8c2"/>
@@ -2373,7 +2453,7 @@
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de938d055-1225-44c8-9d55-2a9c8c9417e8" dur="16" oct="4" pname="g" stem.dir="down" xml:id="x041d631a-25bb-439c-87b3-7284d2111a07"/>
                     <choice>
                       <orig>
-                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de2bdad57-2b00-4334-bc6b-2a8a58c57c11" dur="16" oct="4" pname="g" stem.dir="down" xml:id="o619d11eb-c4cf-4ea8-9b40-7e512f71e3d4"/>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de2bdad57-2b00-4334-bc6b-2a8a58c57c11" dur="16" oct="4" pname="g" stem.dir="down" xml:id="ox293552d3-8e33-4126-8715-28203a78f334"/>
                       </orig>
                       <reg resp="#bw">
                         <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de2bdad57-2b00-4334-bc6b-2a8a58c57c11" dur="16" oct="4" pname="f" stem.dir="down" xml:id="x293552d3-8e33-4126-8715-28203a78f334"/>
@@ -2381,9 +2461,9 @@
                     </choice>
                     <choice>
                       <orig>
-                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d225ffd3c-6c87-40af-9dff-88bbf9f92760" dur="16" oct="4" pname="d" stem.dir="down" xml:id="o1294bc60-101c-4425-abb2-831db1cb3294">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d225ffd3c-6c87-40af-9dff-88bbf9f92760" dur="16" oct="4" pname="d" stem.dir="down" xml:id="ox70136c02-0654-4dfb-9f22-e0347f0a00da">
                           <supplied resp="#bw">
-                            <accid accid.ges="f" xml:id="xe9538263-39d4-43d3-8206-eff1882f9fdc"/>
+                            <accid accid.ges="f" xml:id="oxe9538263-39d4-43d3-8206-eff1882f9fdc"/>
                           </supplied>
                         </note>
                       </orig>
@@ -2397,7 +2477,7 @@
                     </choice>
                     <choice>
                       <orig>
-                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d3554305c-7d46-4146-9c16-a2fd70ba0e38" dur="16" oct="4" pname="e" stem.dir="down" xml:id="o23a3808f-b51c-494c-b546-91bc6a5cec4f"/>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d3554305c-7d46-4146-9c16-a2fd70ba0e38" dur="16" oct="4" pname="e" stem.dir="down" xml:id="oxe51d7632-0993-4c61-8fc6-896609c2b304"/>
                       </orig>
                       <reg resp="#bw">
                         <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d3554305c-7d46-4146-9c16-a2fd70ba0e38" dur="16" oct="4" pname="d" stem.dir="down" xml:id="xe51d7632-0993-4c61-8fc6-896609c2b304"/>
@@ -2409,37 +2489,94 @@
               <staff n="2" xml:id="x03c00952-077f-43b3-90fc-91ee333090d3">
                 <layer n="1" xml:id="x699adcd2-b73d-4bcb-b3ff-4767c90639c1">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#bd97aa90b-410a-488c-91fd-d8fa40ad6a43" xml:id="x13991b62-1154-4ee8-b204-b2678e901e8c">
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dfdc4e885-ad2d-4c00-86a4-772edf8425c1" dur="16" oct="3" pname="c" stem.dir="down" xml:id="x160036e8-9c2c-470a-be3f-c6aa555a2b4e"/>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d18d33203-735a-467e-a484-7a7172466b45" dur="16" oct="3" pname="d" stem.dir="down" xml:id="xedb6f2cc-8b78-48a0-9c2f-a7d8fe4d1bbc"/>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6dc53ec1-5245-4ab6-b692-6665151f3823" dur="16" oct="3" pname="e" stem.dir="down" xml:id="x4a315e54-bd86-4899-b4aa-a79058c161ce">
-                      <supplied resp="#bw">
-                        <accid accid.ges="f" xml:id="xd9f7dada-6a60-4556-a97a-a37205c9d02d"/>
-                      </supplied>
-                    </note>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d945ad03e-daa7-4657-bb8b-486e3b31e2c0" dur="16" oct="3" pname="f" stem.dir="down" xml:id="xbc3ab244-7da3-4d50-bd8f-3c3dae9846c3"/>
-                  </beam>
-                  <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b39db3861-95a0-429a-b2e6-ddcb326b76b0" xml:id="x5490fd50-b6d1-4b79-9ec3-7daa2f9de98c">
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d58f7f546-b924-4416-998c-25d7cf1f771e" dur="16" oct="3" pname="g" stem.dir="down" xml:id="x76c26350-aed2-4803-908e-ff6932233cce"/>
                     <choice>
                       <orig>
-                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#db31af347-f190-493e-8457-dc63617dd555" dur="16" oct="3" pname="g" stem.dir="down" xml:id="od26c4433-fcdd-4639-822c-26f92f4963f0"/>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dfdc4e885-ad2d-4c00-86a4-772edf8425c1" dur="8" oct="3" pname="c" stem.dir="down" xml:id="ox160036e8-9c2c-470a-be3f-c6aa555a2b4e"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dfdc4e885-ad2d-4c00-86a4-772edf8425c1" dur="16" oct="3" pname="c" stem.dir="down" xml:id="x160036e8-9c2c-470a-be3f-c6aa555a2b4e"/>
+                      </reg>
+                    </choice>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d18d33203-735a-467e-a484-7a7172466b45" dur="8" oct="3" pname="d" stem.dir="down" xml:id="oxedb6f2cc-8b78-48a0-9c2f-a7d8fe4d1bbc"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d18d33203-735a-467e-a484-7a7172466b45" dur="16" oct="3" pname="d" stem.dir="down" xml:id="xedb6f2cc-8b78-48a0-9c2f-a7d8fe4d1bbc"/>
+                      </reg>
+                    </choice>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6dc53ec1-5245-4ab6-b692-6665151f3823" dur="8" oct="3" pname="e" stem.dir="down" xml:id="ox4a315e54-bd86-4899-b4aa-a79058c161ce">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="oxd9f7dada-6a60-4556-a97a-a37205c9d02d"/>
+                          </supplied>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6dc53ec1-5245-4ab6-b692-6665151f3823" dur="16" oct="3" pname="e" stem.dir="down" xml:id="x4a315e54-bd86-4899-b4aa-a79058c161ce">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="xd9f7dada-6a60-4556-a97a-a37205c9d02d"/>
+                          </supplied>
+                        </note>
+                      </reg>
+                    </choice>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d945ad03e-daa7-4657-bb8b-486e3b31e2c0" dur="8" oct="3" pname="f" stem.dir="down" xml:id="oxbc3ab244-7da3-4d50-bd8f-3c3dae9846c3"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d945ad03e-daa7-4657-bb8b-486e3b31e2c0" dur="16" oct="3" pname="f" stem.dir="down" xml:id="xbc3ab244-7da3-4d50-bd8f-3c3dae9846c3"/>
+                      </reg>
+                    </choice>
+                  </beam>
+                  <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b39db3861-95a0-429a-b2e6-ddcb326b76b0" xml:id="x5490fd50-b6d1-4b79-9ec3-7daa2f9de98c">
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d58f7f546-b924-4416-998c-25d7cf1f771e" dur="8" oct="3" pname="g" stem.dir="down" xml:id="ox76c26350-aed2-4803-908e-ff6932233cce"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d58f7f546-b924-4416-998c-25d7cf1f771e" dur="16" oct="3" pname="g" stem.dir="down" xml:id="x76c26350-aed2-4803-908e-ff6932233cce"/>
+                      </reg>
+                    </choice>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#db31af347-f190-493e-8457-dc63617dd555" dur="8" oct="3" pname="g" stem.dir="down" xml:id="ox465ffac3-167f-4a45-a43f-d74c7e22b2eb"/>
                       </orig>
                       <reg resp="#bw">
                         <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#db31af347-f190-493e-8457-dc63617dd555" dur="16" oct="3" pname="a" stem.dir="down" xml:id="x465ffac3-167f-4a45-a43f-d74c7e22b2eb"/>
                       </reg>
                     </choice>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d4de36c9e-3803-4aad-9a3e-14b3613bd832" dur="16" oct="3" pname="b" stem.dir="down" xml:id="x903d22a6-808c-4260-ad69-133f4b9885d1">
-                      <supplied resp="#bw">
-                        <accid accid.ges="f" xml:id="x315d1f6d-927b-4ecf-82c0-7c30076a3ef9"/>
-                      </supplied>
-                    </note>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#da2a6d443-950e-4739-9631-6b39c6a0832d" dur="16" oct="4" pname="c" stem.dir="down" xml:id="x41898df1-52b6-4929-8b6c-c534523e6a2b"/>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d4de36c9e-3803-4aad-9a3e-14b3613bd832" dur="8" oct="3" pname="b" stem.dir="down" xml:id="ox903d22a6-808c-4260-ad69-133f4b9885d1">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="ox315d1f6d-927b-4ecf-82c0-7c30076a3ef9"/>
+                          </supplied>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d4de36c9e-3803-4aad-9a3e-14b3613bd832" dur="16" oct="3" pname="b" stem.dir="down" xml:id="x903d22a6-808c-4260-ad69-133f4b9885d1">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="x315d1f6d-927b-4ecf-82c0-7c30076a3ef9"/>
+                          </supplied>
+                        </note>
+                      </reg>
+                    </choice>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#da2a6d443-950e-4739-9631-6b39c6a0832d" dur="8" oct="4" pname="c" stem.dir="down" xml:id="ox41898df1-52b6-4929-8b6c-c534523e6a2b"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#da2a6d443-950e-4739-9631-6b39c6a0832d" dur="16" oct="4" pname="c" stem.dir="down" xml:id="x41898df1-52b6-4929-8b6c-c534523e6a2b"/>
+                      </reg>
+                    </choice>
                   </beam>
                 </layer>
               </staff>
             </measure>
             <sb corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#s99163a7f-4cd8-4c51-b547-accaea95c827" xml:id="s8481b45e-14e5-41d6-b647-25274be07a7b"/>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6b11f98d-4255-415a-a772-009498ed6e20" n="92" xml:id="xfc42ce37-22f8-41e6-bf8a-7b27128e9b79">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6b11f98d-4255-415a-a772-009498ed6e20 ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d3c3e8c7e-172d-4985-8252-a30811e767ce" n="92" xml:id="xfc42ce37-22f8-41e6-bf8a-7b27128e9b79">
               <staff n="1" xml:id="xf83f3543-07a2-447e-b6f8-60fa2ccaa06b">
                 <layer n="1" xml:id="xd3803869-3eec-43a1-ad44-359c2f34ba05">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#bc201e92e-5165-42a6-8a57-b3bfbf3c474c" xml:id="xa1e8eb1a-50fb-4ec8-8540-7129badbb8ce">
@@ -2541,21 +2678,53 @@
                 <layer n="1" xml:id="x6ce499a4-6863-4633-ac72-20d761c60ebd">
                   <supplied resp="#bw">
                     <beam xml:id="xabb6d0be-cb33-47c3-ba01-2cfe71e8e383">
-                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#ddd256fdd-7ea9-4f99-a25d-882e42526e05" dur="16" oct="4" pname="e" stem.dir="down" xml:id="x1e4a42ad-57d5-4476-9388-be9593601b6f">
-                        <accid accid="f" xml:id="x245ed93f-a804-4b20-90e5-902cedb3f8d4"/>
-                      </note>
-                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d3c9edfd1-e6f6-41e0-81af-167f2b0a73a8" dur="16" oct="4" pname="d" stem.dir="down" xml:id="x81b38852-9550-4b97-a3d8-66a5aa2bf510"/>
-                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d7335d976-dd8d-416e-b91d-d281d8fb1a96" dur="16" oct="4" pname="c" stem.dir="down" xml:id="x39073c9f-9ce5-4911-b106-a68c3a53dfd8"/>
-                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d86558377-5348-46a0-87d5-f17db88d0e8c" dur="16" oct="3" pname="b" stem.dir="down" xml:id="xd9e80253-c64e-40db-af24-03ac64af936b">
-                        <accid accid.ges="f" xml:id="xd10a5207-555a-40ef-8333-33c36323ef7b"/>
-                      </note>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#ddd256fdd-7ea9-4f99-a25d-882e42526e05" dur="4" oct="4" pname="e" stem.dir="down" xml:id="ox1e4a42ad-57d5-4476-9388-be9593601b6f">
+                            <accid accid="f" xml:id="ox245ed93f-a804-4b20-90e5-902cedb3f8d4"/>
+                          </note>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#ddd256fdd-7ea9-4f99-a25d-882e42526e05" dur="16" oct="4" pname="e" stem.dir="down" xml:id="x1e4a42ad-57d5-4476-9388-be9593601b6f">
+                            <accid accid="f" xml:id="x245ed93f-a804-4b20-90e5-902cedb3f8d4"/>
+                          </note>
+                        </reg>
+                      </choice>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d3c9edfd1-e6f6-41e0-81af-167f2b0a73a8" dur="4" oct="4" pname="d" stem.dir="down" xml:id="ox81b38852-9550-4b97-a3d8-66a5aa2bf510"/>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d3c9edfd1-e6f6-41e0-81af-167f2b0a73a8" dur="16" oct="4" pname="d" stem.dir="down" xml:id="x81b38852-9550-4b97-a3d8-66a5aa2bf510"/>
+                        </reg>
+                      </choice>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d7335d976-dd8d-416e-b91d-d281d8fb1a96" dur="4" oct="4" pname="c" stem.dir="down" xml:id="ox39073c9f-9ce5-4911-b106-a68c3a53dfd8"/>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d7335d976-dd8d-416e-b91d-d281d8fb1a96" dur="16" oct="4" pname="c" stem.dir="down" xml:id="x39073c9f-9ce5-4911-b106-a68c3a53dfd8"/>
+                        </reg>
+                      </choice>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d86558377-5348-46a0-87d5-f17db88d0e8c" dur="4" oct="3" pname="b" stem.dir="down" xml:id="oxd9e80253-c64e-40db-af24-03ac64af936b">
+                            <accid accid.ges="f" xml:id="oxd10a5207-555a-40ef-8333-33c36323ef7b"/>
+                          </note>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d86558377-5348-46a0-87d5-f17db88d0e8c" dur="16" oct="3" pname="b" stem.dir="down" xml:id="xd9e80253-c64e-40db-af24-03ac64af936b">
+                            <accid accid.ges="f" xml:id="xd10a5207-555a-40ef-8333-33c36323ef7b"/>
+                          </note>
+                        </reg>
+                      </choice>
                     </beam>
                   </supplied>
                   <supplied resp="#bw">
                     <beam xml:id="x1e8c727f-2afa-4bcd-becc-9cdac528a4c4">
                       <choice>
                         <orig>
-                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d3024f8ec-f27b-4a83-823a-f828037f0076" dur="16" oct="3" pname="g" stem.dir="down" xml:id="o20f81f96-fc64-4340-bd9c-12e6ec411291"/>
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d3024f8ec-f27b-4a83-823a-f828037f0076" dur="4" oct="3" pname="g" stem.dir="down" xml:id="ox8600493c-334b-4297-b3da-d2893255f5f5"/>
                         </orig>
                         <reg resp="#bw">
                           <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d3024f8ec-f27b-4a83-823a-f828037f0076" dur="16" oct="3" pname="a" stem.dir="down" xml:id="x8600493c-334b-4297-b3da-d2893255f5f5"/>
@@ -2563,16 +2732,32 @@
                       </choice>
                       <choice>
                         <orig>
-                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d970dc3b4-819c-437b-8345-96675ddab164" dur="16" oct="3" pname="f" stem.dir="down" xml:id="o0efb81ad-0678-4608-a45f-e92c4418b597"/>
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d970dc3b4-819c-437b-8345-96675ddab164" dur="4" oct="3" pname="f" stem.dir="down" xml:id="ox3b8f65ce-807c-4bc7-ad5d-e7302353f0ec"/>
                         </orig>
                         <reg resp="#bw">
                           <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d970dc3b4-819c-437b-8345-96675ddab164" dur="16" oct="3" pname="g" stem.dir="down" xml:id="x3b8f65ce-807c-4bc7-ad5d-e7302353f0ec"/>
                         </reg>
                       </choice>
-                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6afc976b-e5f9-466b-8141-ea4be1df5021" dur="16" oct="3" pname="f" stem.dir="down" xml:id="x54834fa5-dcd9-4000-af51-6c18c86b5106"/>
-                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dd3902456-310b-4ed4-ac45-0c6936de494c" dur="16" oct="3" pname="e" stem.dir="down" xml:id="x11634834-a7a4-45b1-98fd-28204aad49cc">
-                        <accid accid="f" xml:id="xf8817795-d125-46e4-8fee-7d8a042299ab"/>
-                      </note>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6afc976b-e5f9-466b-8141-ea4be1df5021" dur="4" oct="3" pname="f" stem.dir="down" xml:id="ox54834fa5-dcd9-4000-af51-6c18c86b5106"/>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6afc976b-e5f9-466b-8141-ea4be1df5021" dur="16" oct="3" pname="f" stem.dir="down" xml:id="x54834fa5-dcd9-4000-af51-6c18c86b5106"/>
+                        </reg>
+                      </choice>
+                      <choice>
+                        <orig>
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dd3902456-310b-4ed4-ac45-0c6936de494c" dur="4" oct="3" pname="e" stem.dir="down" xml:id="ox11634834-a7a4-45b1-98fd-28204aad49cc">
+                            <accid accid="f" xml:id="oxf8817795-d125-46e4-8fee-7d8a042299ab"/>
+                          </note>
+                        </orig>
+                        <reg resp="#bw">
+                          <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dd3902456-310b-4ed4-ac45-0c6936de494c" dur="16" oct="3" pname="e" stem.dir="down" xml:id="x11634834-a7a4-45b1-98fd-28204aad49cc">
+                            <accid accid="f" xml:id="xf8817795-d125-46e4-8fee-7d8a042299ab"/>
+                          </note>
+                        </reg>
+                      </choice>
                     </beam>
                   </supplied>
                 </layer>
@@ -2687,14 +2872,28 @@
               <staff n="1" xml:id="xd5f55907-81ef-4173-9398-a1409b9bad3c">
                 <layer n="1" xml:id="x5a40b32e-fa5e-4027-b109-1ced8d7365d5">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b4e310e9f-a2f6-40c1-84f6-e76b3464ab6a ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b11d1034d-b676-42e4-ae7a-e8122c1af4ed" xml:id="x24b04856-eefd-477b-add8-994e13b7a5ed">
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#db5ce4f9c-ccde-4850-a4c6-a4dabd4a661d" dur="8" oct="5" pname="f" stem.dir="down" xml:id="x78e375d6-8878-4865-92e4-5e570b42ab00"/>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#db5ce4f9c-ccde-4850-a4c6-a4dabd4a661d" dur="16" oct="5" pname="f" stem.dir="down" xml:id="ox78e375d6-8878-4865-92e4-5e570b42ab00"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#db5ce4f9c-ccde-4850-a4c6-a4dabd4a661d" dur="8" oct="5" pname="f" stem.dir="down" xml:id="x78e375d6-8878-4865-92e4-5e570b42ab00"/>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d21d47acc-af3c-4075-a75e-8edbed25a64b" dur="16" oct="5" pname="e" stem.dir="down" xml:id="x97dc99d7-390a-405e-9054-f95e5dd4001a">
                       <supplied resp="#bw">
                         <accid accid="n" xml:id="xfee12ccf-8730-4d97-b771-d8ba4a183c50"/>
                       </supplied>
                       <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#daee76bdb-6b10-42f4-9902-fefc83150a5d" xml:id="d957c99db-45ba-4217-8e55-c18df1e73879"/>
                     </note>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#df4655a20-03f5-4c2e-a498-2914303f8c12" dur="32" oct="5" pname="e" stem.dir="down" xml:id="xc6556329-1a96-4364-a1e3-ff43136eb3d6"/>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#df4655a20-03f5-4c2e-a498-2914303f8c12" dur="16" oct="5" pname="e" stem.dir="down" xml:id="oxc6556329-1a96-4364-a1e3-ff43136eb3d6"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#df4655a20-03f5-4c2e-a498-2914303f8c12" dur="32" oct="5" pname="e" stem.dir="down" xml:id="xc6556329-1a96-4364-a1e3-ff43136eb3d6"/>
+                      </reg>
+                    </choice>
                   </beam>
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d7139b300-8894-4535-9787-07aa669103db" dur="4" oct="5" pname="f" stem.dir="down" xml:id="xe653b247-7747-431d-ac44-fd8aa235052a"/>
                 </layer>
@@ -2710,15 +2909,36 @@
                 <layer n="1" xml:id="x37f17ae0-df0d-4021-90cd-7cff5b80916e">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#be554e703-9b5b-4abe-9ac6-0e74a282eb7d ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#baf812797-76f2-47f8-90b7-fa2c2d0cb6b6 ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#be7ff1962-eb35-4574-b0d2-6caa09c3571f" xml:id="x401aa689-26f2-4f75-89d9-a5e50f51f610">
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de56cfd80-9ecf-4c33-b148-cb85c66c16a2" dur="8" oct="5" pname="g" stem.dir="down" xml:id="x2ed02040-6b41-447b-8e2d-386acc67dc78"/>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dd4484f5a-9050-424a-904e-c15942486910" dur="16" oct="5" pname="f" stem.dir="down" xml:id="xce28a71a-6546-4543-8bf4-3d0c21e09496">
-                      <accid accid="s" corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dfae37ae8-f416-4041-8380-a5e64d32d268" xml:id="x4897c8d6-380e-4891-b948-ec6692b13c8a"/>
-                      <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#ddf5179d3-d18e-4f9b-be9c-787768bfb16d" xml:id="d8cc91af8-9dd3-48a7-8e15-c157a79ae25e"/>
-                    </note>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dd25ff902-f143-4c79-bb3a-5b1538fb5f51" dur="32" oct="5" pname="f" stem.dir="down" xml:id="x146bee45-3288-4aef-88e3-063d88dea038">
-                      <supplied resp="#bw">
-                        <accid accid.ges="s" xml:id="xee2870bb-42de-4b2e-a157-69b780d7c8db"/>
-                      </supplied>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dd4484f5a-9050-424a-904e-c15942486910" dur="32" oct="5" pname="f" stem.dir="down" xml:id="oxce28a71a-6546-4543-8bf4-3d0c21e09496">
+                          <accid accid="s" corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dfae37ae8-f416-4041-8380-a5e64d32d268" xml:id="ox4897c8d6-380e-4891-b948-ec6692b13c8a"/>
+                          <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#ddf5179d3-d18e-4f9b-be9c-787768bfb16d" xml:id="od8cc91af8-9dd3-48a7-8e15-c157a79ae25e"/>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dd4484f5a-9050-424a-904e-c15942486910" dur="16" oct="5" pname="f" stem.dir="down" xml:id="xce28a71a-6546-4543-8bf4-3d0c21e09496">
+                          <accid accid="s" corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dfae37ae8-f416-4041-8380-a5e64d32d268" xml:id="x4897c8d6-380e-4891-b948-ec6692b13c8a"/>
+                          <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#ddf5179d3-d18e-4f9b-be9c-787768bfb16d" xml:id="d8cc91af8-9dd3-48a7-8e15-c157a79ae25e"/>
+                        </note>
+                      </reg>
+                    </choice>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dd25ff902-f143-4c79-bb3a-5b1538fb5f51" dur="16" oct="5" pname="f" stem.dir="down" xml:id="ox146bee45-3288-4aef-88e3-063d88dea038">
+                          <supplied resp="#bw">
+                            <accid accid.ges="s" xml:id="oxee2870bb-42de-4b2e-a157-69b780d7c8db"/>
+                          </supplied>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dd25ff902-f143-4c79-bb3a-5b1538fb5f51" dur="32" oct="5" pname="f" stem.dir="down" xml:id="x146bee45-3288-4aef-88e3-063d88dea038">
+                          <supplied resp="#bw">
+                            <accid accid.ges="s" xml:id="xee2870bb-42de-4b2e-a157-69b780d7c8db"/>
+                          </supplied>
+                        </note>
+                      </reg>
+                    </choice>
                   </beam>
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d52562800-db57-4140-a35d-d00abf42f14a" dur="4" oct="5" pname="g" stem.dir="down" xml:id="x9bbf9b21-fda8-4f3f-83e0-d7f860516551"/>
                 </layer>
@@ -2730,7 +2950,7 @@
               </staff>
             </measure>
             <sb corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#sc755809c-5ea6-4c51-9dd7-1f6ac67294ba" xml:id="s0d8ecc4d-2217-490e-bb5c-cc0ee04c4fc9"/>
-            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dad298476-3d4b-4ba7-b20a-0929dfe98334" n="102" xml:id="x3d29cbc4-8873-403a-8604-a1f0e412f477">
+            <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dad298476-3d4b-4ba7-b20a-0929dfe98334 ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#db707573f-e0b4-46a4-91c7-6f49bd3e8cbc" n="102" xml:id="x3d29cbc4-8873-403a-8604-a1f0e412f477">
               <staff n="1" xml:id="x02bf9ef7-0ebb-4b43-867d-170835d6cfc1">
                 <layer n="1" xml:id="xd8967926-444e-4282-a393-dac2597d8356">
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dfd593313-6f1d-4630-b8fa-33d942e2ce12" dur="4" oct="5" pname="g" stem.dir="down" xml:id="x33beb730-661d-4caa-84d2-b731b5ceb18b">
@@ -2759,7 +2979,7 @@
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d040b4f53-1960-4464-96b6-97af28bd6d27" dur="4" oct="5" pname="d" stem.dir="down" xml:id="x22fe240f-e191-42f6-8755-be7e8b60beb1"/>
                   <choice>
                     <orig>
-                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de27a5d04-9c4a-4906-9565-98dec2cd1866" dur="4" oct="4" pname="b" stem.dir="down" xml:id="o0197583a-bb15-44d7-a51d-4c24481ca0d1"/>
+                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de27a5d04-9c4a-4906-9565-98dec2cd1866" dur="4" oct="4" pname="b" stem.dir="down" xml:id="ox4483c1e9-de86-4b22-b395-4320f31da9c5"/>
                     </orig>
                     <reg resp="#bw">
                       <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de27a5d04-9c4a-4906-9565-98dec2cd1866" dur="4" oct="5" pname="c" stem.dir="down" xml:id="x4483c1e9-de86-4b22-b395-4320f31da9c5"/>
@@ -2778,12 +2998,24 @@
                 <layer n="1" xml:id="x6a296175-df4f-48e5-a91b-6a8d7f8254bc">
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dae0c4a37-a532-4c4e-b124-1bf80747ea40" dur="4" oct="5" pname="f" stem.dir="down" xml:id="x270653e9-10f2-48e2-b392-26f2f8681e0d"/>
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b145d00a7-4238-4c48-8533-14900ca5b1c9 ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#bef77c93c-1979-4def-afdf-09abbb3831ab" xml:id="x74ae7e7d-40b8-41ec-b06c-413d4192aa1d">
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d0b23a38c-7629-4faa-8d84-9af8d25510fe" dur="8" oct="5" pname="e" stem.dir="down" xml:id="xe2d6c20d-ff2a-4e89-836b-daa857119fc7">
-                      <supplied resp="#bw">
-                        <accid accid="n" xml:id="x9e832971-c9fb-4d4d-abff-fb10058a6411"/>
-                      </supplied>
-                      <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d0824aef0-8e19-43fb-a87e-bcf91a920942" xml:id="d8c94669e-39ac-4730-93e3-500a75b8730f"/>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d0b23a38c-7629-4faa-8d84-9af8d25510fe" dur="16" oct="5" pname="e" stem.dir="down" xml:id="oxe2d6c20d-ff2a-4e89-836b-daa857119fc7">
+                          <supplied resp="#bw">
+                            <accid accid="n" xml:id="ox9e832971-c9fb-4d4d-abff-fb10058a6411"/>
+                          </supplied>
+                          <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d0824aef0-8e19-43fb-a87e-bcf91a920942" xml:id="od8c94669e-39ac-4730-93e3-500a75b8730f"/>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d0b23a38c-7629-4faa-8d84-9af8d25510fe" dur="8" oct="5" pname="e" stem.dir="down" xml:id="xe2d6c20d-ff2a-4e89-836b-daa857119fc7">
+                          <supplied resp="#bw">
+                            <accid accid="n" xml:id="x9e832971-c9fb-4d4d-abff-fb10058a6411"/>
+                          </supplied>
+                          <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d0824aef0-8e19-43fb-a87e-bcf91a920942" xml:id="d8c94669e-39ac-4730-93e3-500a75b8730f"/>
+                        </note>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d7b30e50f-b387-4544-97b8-16b243ee719e" dur="16" oct="5" pname="e" stem.dir="down" xml:id="x9d426ebe-d0f6-4739-a862-7385aab0bfb5"/>
                   </beam>
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d107517dc-54fb-43ea-98b4-efd5f8d9d132" dur="4" oct="5" pname="f" stem.dir="down" xml:id="xe622ec25-f700-44e3-b5e1-ba63bd4d6f22"/>
@@ -2802,9 +3034,18 @@
                     <accid accid="f" corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#df182000c-504e-470a-9cd9-168cb7471528" xml:id="x33b6b723-1b62-46d2-bc38-e3bfae69fb19"/>
                   </note>
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#bce1bab62-e551-4909-98df-97c496d6dbab ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b05604a0f-3a3e-42b8-b41e-7d150abed099" xml:id="xf82f32fc-6ab3-4f58-9750-a58d6c65d326">
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d445353a3-41ce-4a17-85b6-1c4bd0259dc8" dur="8" oct="5" pname="f" stem.dir="down" xml:id="xbcd7456f-040b-40c1-949e-d48b643c128d">
-                      <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d45ff286d-c465-4a57-8b27-c4da57614b68" xml:id="d84e5abc2-70c6-4e99-8b29-154411837643"/>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d445353a3-41ce-4a17-85b6-1c4bd0259dc8" dur="16" oct="5" pname="f" stem.dir="down" xml:id="oxbcd7456f-040b-40c1-949e-d48b643c128d">
+                          <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d45ff286d-c465-4a57-8b27-c4da57614b68" xml:id="od84e5abc2-70c6-4e99-8b29-154411837643"/>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d445353a3-41ce-4a17-85b6-1c4bd0259dc8" dur="8" oct="5" pname="f" stem.dir="down" xml:id="xbcd7456f-040b-40c1-949e-d48b643c128d">
+                          <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d45ff286d-c465-4a57-8b27-c4da57614b68" xml:id="d84e5abc2-70c6-4e99-8b29-154411837643"/>
+                        </note>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de23b4562-7e8f-4e16-b0e0-07cc139aa1f4" dur="16" oct="5" pname="f" stem.dir="down" xml:id="x86483f3f-9be5-4caf-b220-4df80272f1a1"/>
                   </beam>
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d63a94095-2cc2-479e-94fc-d95c1ade6435" dur="4" oct="5" pname="g" stem.dir="down" xml:id="xb3eb7a52-43b4-472b-b42b-29f1565d9836">
@@ -3136,7 +3377,7 @@
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de994467b-7e5e-4dbf-8489-c23b2deb2321" dur="16" oct="5" pname="d" stem.dir="down" xml:id="x9f37ae1e-8c4d-45a7-bd59-8e2216b6e29e"/>
                     <choice>
                       <orig>
-                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d2a319258-d18f-4a74-beac-6d893ef9d2c4" dur="16" oct="4" pname="g" stem.dir="down" xml:id="o5c82ec37-c45a-4ef6-a8d5-cec04c62d279"/>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d2a319258-d18f-4a74-beac-6d893ef9d2c4" dur="16" oct="4" pname="g" stem.dir="down" xml:id="ox96772f58-3d98-48a7-a9fd-7c3a73a76fbd"/>
                       </orig>
                       <reg resp="#bw">
                         <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d2a319258-d18f-4a74-beac-6d893ef9d2c4" dur="16" oct="4" pname="f" stem.dir="down" xml:id="x96772f58-3d98-48a7-a9fd-7c3a73a76fbd"/>
@@ -3205,7 +3446,14 @@
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d1d7ccd8b-d587-44ad-b7e6-dce12c8b7ced" dur="16" oct="2" pname="a" stem.dir="up" xml:id="xb08d1596-c89c-40cd-a63c-918912cd465b">
                       <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dfc2cebdf-2012-45ce-9792-b32adb5802c7" xml:id="d671682df-e575-4cd7-adf6-5b6f7c8a6be5"/>
                     </note>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d0aeeee9e-cf71-487a-bcdc-b8c49867ed41" dur="32" oct="2" pname="a" stem.dir="up" xml:id="x35d431b6-8883-45ab-927d-59cc627a5ccf"/>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d0aeeee9e-cf71-487a-bcdc-b8c49867ed41" dur="16" oct="2" pname="a" stem.dir="up" xml:id="ox35d431b6-8883-45ab-927d-59cc627a5ccf"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d0aeeee9e-cf71-487a-bcdc-b8c49867ed41" dur="32" oct="2" pname="a" stem.dir="up" xml:id="x35d431b6-8883-45ab-927d-59cc627a5ccf"/>
+                      </reg>
+                    </choice>
                   </beam>
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d50ede902-8378-4b11-9b18-bef0c5cd3f8b" dur="4" oct="2" pname="a" stem.dir="up" xml:id="x88909cd5-7963-47cc-bee5-c02fe6808a24"/>
                 </layer>
@@ -3244,9 +3492,9 @@
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#df7f18a4a-d37b-421d-a58a-f778e1673df1" dur="16" oct="5" pname="d" stem.dir="down" xml:id="x2c1d6587-33ab-4734-a4fb-953f5c4ef13d"/>
                     <choice>
                       <orig>
-                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#db6e0ef4c-6c11-4331-b232-da651a5a6558" dur="16" oct="5" pname="c" stem.dir="down" xml:id="o5a7dd947-c8f0-43f6-98f2-63cca4dde30e">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#db6e0ef4c-6c11-4331-b232-da651a5a6558" dur="16" oct="5" pname="c" stem.dir="down" xml:id="ox52bd45b3-efe2-4aef-8358-f7d6d2d6f09a">
                           <supplied resp="#bw">
-                            <accid accid.ges="f" xml:id="x0fc1fe0e-fa19-46f2-ba94-e6df84d1d0f6"/>
+                            <accid accid.ges="f" xml:id="ox0fc1fe0e-fa19-46f2-ba94-e6df84d1d0f6"/>
                           </supplied>
                         </note>
                       </orig>
@@ -3267,13 +3515,20 @@
                 </layer>
                 <layer n="2" xml:id="xcef32bc1-563c-4905-bdb8-fbcc94e91739">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#ba7227e5e-b33b-4d2d-a187-c08065190a07 ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b5a504b8f-d18c-451b-b6b1-5815b4e36413" xml:id="x60cf878d-f0b6-40c2-ba2d-f0991723e080">
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d5ae8ee4c-304d-4f1f-a53c-fe2079d76998" dur="8" oct="3" pname="d" stem.dir="down" xml:id="x1d8ea59e-12e9-4d2f-aac3-8c6c5650bc7b"/>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d5ae8ee4c-304d-4f1f-a53c-fe2079d76998" dur="16" oct="3" pname="d" stem.dir="down" xml:id="ox1d8ea59e-12e9-4d2f-aac3-8c6c5650bc7b"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d5ae8ee4c-304d-4f1f-a53c-fe2079d76998" dur="8" oct="3" pname="d" stem.dir="down" xml:id="x1d8ea59e-12e9-4d2f-aac3-8c6c5650bc7b"/>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de57a708d-f835-4374-b473-a1273d2bfed5" dur="16" oct="3" pname="d" stem.dir="down" xml:id="x088c7089-bd57-47b8-8e3d-ee3494c4c886"/>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d97ca3210-5ef0-41a5-9c5a-b0778d98ec7b" dur="16" oct="3" pname="d" stem.dir="down" xml:id="xf49518c8-e55c-41c1-8a5e-892338a983d6"/>
                   </beam>
                   <choice>
                     <orig>
-                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6c1d1f56-a901-451d-b51b-d57d2e181cf2" dur="4" oct="3" pname="c" stem.dir="down" xml:id="o92ada7e5-afa9-4216-ae02-23fecd09ee3f"/>
+                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6c1d1f56-a901-451d-b51b-d57d2e181cf2" dur="4" oct="3" pname="c" stem.dir="down" xml:id="ox942743b0-2706-490c-8cbf-687bca8ce1c9"/>
                     </orig>
                     <reg resp="#bw">
                       <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6c1d1f56-a901-451d-b51b-d57d2e181cf2" dur="4" oct="3" pname="d" stem.dir="down" xml:id="x942743b0-2706-490c-8cbf-687bca8ce1c9"/>
@@ -3289,8 +3544,8 @@
                 <layer n="1" xml:id="x4632714a-9721-4b30-a262-c0c96e62558d">
                   <choice>
                     <orig>
-                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de1011c0c-c076-4358-a45e-960cf7791dad" dur="4" oct="4" pname="f" stem.dir="down" xml:id="o63b90d40-153a-4884-9345-add0152cfd53">
-                        <accid accid="n" corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d968d3f42-4e39-46e8-9da0-40d0aa17b8a7" func="caution" xml:id="x702c1cf7-97c3-422f-a575-778194fc6a7c"/>
+                      <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de1011c0c-c076-4358-a45e-960cf7791dad" dur="4" oct="4" pname="f" stem.dir="down" xml:id="oxfc69418d-3084-4648-aac8-1895f37f1899">
+                        <accid accid="n" corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d968d3f42-4e39-46e8-9da0-40d0aa17b8a7" func="caution" xml:id="ox702c1cf7-97c3-422f-a575-778194fc6a7c"/>
                       </note>
                     </orig>
                     <reg resp="#bw">
@@ -3300,14 +3555,46 @@
                     </reg>
                   </choice>
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b08d73e24-c9a0-46b4-a2d4-e83c6e81cbea" xml:id="xb9b6816a-e1de-4df4-a3dd-d52ac3e5f5c9">
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de47045be-c0a6-499d-a98e-bc128a035441" dur="16" oct="4" pname="g" stem.dir="down" xml:id="x76df3dd9-705d-40be-8ed4-7bd0ebc48520"/>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d5450ecef-ac86-46ac-9a6a-0b713352c175" dur="16" oct="4" pname="f" stem.dir="down" xml:id="xbda72dfe-3d54-4b6e-9cfb-5c4d39c91e85"/>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d581027c5-2abf-46d3-aa91-ba3f08e0dc71" dur="16" oct="4" pname="d" stem.dir="down" xml:id="xc3a0753f-5c31-461b-9510-d884701e6f7c"/>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dd000115f-7fcb-442c-9881-76c344c75cd6" dur="16" oct="3" pname="b" stem.dir="down" xml:id="x741f2fdc-8f28-46a1-a638-b8a2e93cde71">
-                      <supplied resp="#bw">
-                        <accid accid.ges="f" xml:id="x115e8801-0772-484a-8771-6988adb7a892"/>
-                      </supplied>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de47045be-c0a6-499d-a98e-bc128a035441" dur="8" oct="4" pname="g" stem.dir="down" xml:id="ox76df3dd9-705d-40be-8ed4-7bd0ebc48520"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#de47045be-c0a6-499d-a98e-bc128a035441" dur="16" oct="4" pname="g" stem.dir="down" xml:id="x76df3dd9-705d-40be-8ed4-7bd0ebc48520"/>
+                      </reg>
+                    </choice>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d5450ecef-ac86-46ac-9a6a-0b713352c175" dur="8" oct="4" pname="f" stem.dir="down" xml:id="oxbda72dfe-3d54-4b6e-9cfb-5c4d39c91e85"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d5450ecef-ac86-46ac-9a6a-0b713352c175" dur="16" oct="4" pname="f" stem.dir="down" xml:id="xbda72dfe-3d54-4b6e-9cfb-5c4d39c91e85"/>
+                      </reg>
+                    </choice>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d581027c5-2abf-46d3-aa91-ba3f08e0dc71" dur="8" oct="4" pname="d" stem.dir="down" xml:id="oxc3a0753f-5c31-461b-9510-d884701e6f7c"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d581027c5-2abf-46d3-aa91-ba3f08e0dc71" dur="16" oct="4" pname="d" stem.dir="down" xml:id="xc3a0753f-5c31-461b-9510-d884701e6f7c"/>
+                      </reg>
+                    </choice>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dd000115f-7fcb-442c-9881-76c344c75cd6" dur="8" oct="3" pname="b" stem.dir="down" xml:id="ox741f2fdc-8f28-46a1-a638-b8a2e93cde71">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="ox115e8801-0772-484a-8771-6988adb7a892"/>
+                          </supplied>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dd000115f-7fcb-442c-9881-76c344c75cd6" dur="16" oct="3" pname="b" stem.dir="down" xml:id="x741f2fdc-8f28-46a1-a638-b8a2e93cde71">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="x115e8801-0772-484a-8771-6988adb7a892"/>
+                          </supplied>
+                        </note>
+                      </reg>
+                    </choice>
                   </beam>
                 </layer>
               </staff>
@@ -3333,9 +3620,9 @@
                     </note>
                     <choice>
                       <orig>
-                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dc22ff123-7c39-4be3-ac6a-bc30d261db18" dur="32" oct="5" pname="d" stem.dir="down" xml:id="o460a45e9-aff9-4329-9514-5f7d8a8127f7">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dc22ff123-7c39-4be3-ac6a-bc30d261db18" dur="32" oct="5" pname="d" stem.dir="down" xml:id="ox65fba78e-f533-40f3-b517-8d3d1c3443c3">
                           <supplied resp="#bw">
-                            <accid accid.ges="f" xml:id="x1cc5ee80-eaa8-4bf5-9a4a-0b2699bc3b63"/>
+                            <accid accid.ges="f" xml:id="ox1cc5ee80-eaa8-4bf5-9a4a-0b2699bc3b63"/>
                           </supplied>
                         </note>
                       </orig>
@@ -3357,9 +3644,18 @@
                 <layer n="1" xml:id="x5e96ec79-e2dd-4220-9cb5-fb29bd9efe00">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b3e17ea4b-c801-45c4-9b18-d047b30c8531 ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b62479b8b-b5e2-4bee-8931-7a95c9ee22a7 ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#bbf50718e-e984-40a0-940a-574b8e7973e3" xml:id="x6af9dd3c-35c1-468d-856a-543472fcbc14">
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dbc16c64f-ec51-4449-8689-6288260763ae" dur="8" oct="2" pname="a" stem.dir="up" xml:id="x412908d2-85aa-425a-94f9-54abab7115df"/>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6fb4e2d5-0e3f-4eb0-b368-ad55d687df35" dur="16" oct="2" pname="a" stem.dir="up" xml:id="xc2266c2d-9085-4aed-9de9-7be46bc059ea">
-                      <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d2256b69b-8467-4bc5-bd51-443ab084ea74" xml:id="d80a1d5df-e9f4-450e-96ab-e46d7a99bea6"/>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6fb4e2d5-0e3f-4eb0-b368-ad55d687df35" dur="32" oct="2" pname="a" stem.dir="up" xml:id="oxc2266c2d-9085-4aed-9de9-7be46bc059ea">
+                          <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d2256b69b-8467-4bc5-bd51-443ab084ea74" xml:id="od80a1d5df-e9f4-450e-96ab-e46d7a99bea6"/>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d6fb4e2d5-0e3f-4eb0-b368-ad55d687df35" dur="16" oct="2" pname="a" stem.dir="up" xml:id="xc2266c2d-9085-4aed-9de9-7be46bc059ea">
+                          <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d2256b69b-8467-4bc5-bd51-443ab084ea74" xml:id="d80a1d5df-e9f4-450e-96ab-e46d7a99bea6"/>
+                        </note>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d714184b7-cca6-4e94-9f33-6f81c32563b8" dur="32" oct="2" pname="a" stem.dir="up" xml:id="x4cb61e46-05df-42fb-8f9f-893624af4f45"/>
                   </beam>
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d5b286cdd-3b6e-4feb-8055-59e8576bf933" dur="4" oct="2" pname="a" stem.dir="up" xml:id="x1d508cc3-e0d6-43e2-8abc-f6ff2b6d52e1"/>
@@ -3387,11 +3683,22 @@
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dbca0c179-4410-4a86-bf6a-d86b1a0846a1" dur="16" oct="5" pname="g" stem.dir="down" xml:id="x5e68ee25-3601-4f95-8e7b-b9ce4fd039dd"/>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d3dc86317-4262-4265-8dab-c9d69fbd35dc" dur="16" oct="5" pname="f" stem.dir="down" xml:id="x19defa64-39b5-4156-a93e-fbc2fccdad12"/>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dab3dc5f0-d120-4ffc-bf7b-9424973c4c50" dur="16" oct="5" pname="d" stem.dir="down" xml:id="xc6d115bc-925d-4e3a-990c-b2e38bac8444"/>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d3719ef7e-5adb-40b7-b975-b83a3f5413b9" dur="16" oct="4" pname="b" stem.dir="down" xml:id="xa8d4727e-2d43-42b5-b095-de6b5cb5f7bc">
-                      <supplied resp="#bw">
-                        <accid accid.ges="f" xml:id="xd3454adc-607a-49f0-ae79-4f2ad93c0f3b"/>
-                      </supplied>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d3719ef7e-5adb-40b7-b975-b83a3f5413b9" dur="8" oct="4" pname="b" stem.dir="down" xml:id="oxa8d4727e-2d43-42b5-b095-de6b5cb5f7bc">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="oxd3454adc-607a-49f0-ae79-4f2ad93c0f3b"/>
+                          </supplied>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d3719ef7e-5adb-40b7-b975-b83a3f5413b9" dur="16" oct="4" pname="b" stem.dir="down" xml:id="xa8d4727e-2d43-42b5-b095-de6b5cb5f7bc">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="xd3454adc-607a-49f0-ae79-4f2ad93c0f3b"/>
+                          </supplied>
+                        </note>
+                      </reg>
+                    </choice>
                   </beam>
                   <space dur="4" xml:id="xf8040694-80a2-480d-9e25-9f085cd238b5"/>
                 </layer>
@@ -3399,10 +3706,26 @@
               <staff n="2" xml:id="x1cb739cc-9488-45ce-b384-3d41a89ba37e">
                 <layer n="1" xml:id="x86f66cd8-945b-4fcf-89ed-97837d3bf4c6">
                   <beam corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#b6d50d834-0b32-47b2-b739-15de981504fd ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#bea38b544-8be8-46dc-b5dd-8d96113d8d2a ../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#bcac3f3eb-1321-465e-9738-6878118b1d7a" xml:id="x1522e477-3dc5-4839-9e4d-9f4009e24d08">
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d68b9157c-f237-4877-8d43-ed6b96c80a3e" dur="8" oct="3" pname="d" stem.dir="up" xml:id="x90caa0c0-2273-4577-95f5-c862a24fe96c"/>
-                    <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d253ede41-699f-4ded-b76c-495ec209bcfa" dur="16" oct="3" pname="d" stem.dir="up" xml:id="x6ee6e346-2aeb-4639-a9c6-c674f5a4c115">
-                      <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#db38c5eea-74e0-40cc-9c5f-2460123f9fe9" xml:id="d9bb845d8-e6fd-4e62-90b8-905dd9758e69"/>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d68b9157c-f237-4877-8d43-ed6b96c80a3e" dur="32" oct="3" pname="d" stem.dir="up" xml:id="ox90caa0c0-2273-4577-95f5-c862a24fe96c"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d68b9157c-f237-4877-8d43-ed6b96c80a3e" dur="8" oct="3" pname="d" stem.dir="up" xml:id="x90caa0c0-2273-4577-95f5-c862a24fe96c"/>
+                      </reg>
+                    </choice>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d253ede41-699f-4ded-b76c-495ec209bcfa" dur="32" oct="3" pname="d" stem.dir="up" xml:id="ox6ee6e346-2aeb-4639-a9c6-c674f5a4c115">
+                          <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#db38c5eea-74e0-40cc-9c5f-2460123f9fe9" xml:id="od9bb845d8-e6fd-4e62-90b8-905dd9758e69"/>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#d253ede41-699f-4ded-b76c-495ec209bcfa" dur="16" oct="3" pname="d" stem.dir="up" xml:id="x6ee6e346-2aeb-4639-a9c6-c674f5a4c115">
+                          <dot corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#db38c5eea-74e0-40cc-9c5f-2460123f9fe9" xml:id="d9bb845d8-e6fd-4e62-90b8-905dd9758e69"/>
+                        </note>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#da14ab911-b350-422d-ac32-7e613b423e3c" dur="32" oct="3" pname="d" stem.dir="up" xml:id="xa5eaccc3-64ca-4f4f-8883-ca1774abed51"/>
                   </beam>
                   <note corresp="../diplomaticTranscripts/Landsberg_8-1_p022_wz01_dt.xml#dff243b3e-5654-411f-952f-5b010922ab1c" dur="4" oct="3" pname="d" stem.dir="up" xml:id="x9341aeca-25fe-4d0d-be83-b8088f30e419"/>

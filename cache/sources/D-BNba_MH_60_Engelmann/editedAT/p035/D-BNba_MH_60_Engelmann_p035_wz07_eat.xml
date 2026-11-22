@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="xd6265cb8-a5d3-4e22-a6b2-d413bf29157b">
           <name xml:id="xaca63571-50fe-4a22-8864-bfb66cf4a0f2">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="26e0bb7398c67a77953dc1143d44cfd49ea4bc56" xml:id="bw_liquifier">
+        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="xf684f7d7-de23-4368-ba0e-080d013457a8">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-08-10" n="2" resp="#bw">
+      <change isodate="2026-11-22" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -246,9 +246,18 @@
                       <accid accid="n" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d3b88651b-fc6a-4d23-8e89-2ae8a95f7f2a" xml:id="xdf93c39e-b81e-4eae-8f23-e575478ebc21"/>
                     </note>
                     <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#dc6ff5dab-e8c0-46af-b308-b283b9e10bc7" dur="16" oct="5" pname="e" stem.dir="down" xml:id="x6d56d5ed-d3d4-4332-ab87-40b247a1e02b"/>
-                    <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d105afe69-792b-4961-b090-026c429ffaf6" dur="16" oct="5" pname="e" stem.dir="down" xml:id="x3b4deef0-bf9a-4f05-b274-c56dd6fa66b6">
-                      <accid accid="f" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d97e9aebf-1748-47ed-a45c-62ca0c2e6904" xml:id="x81642c4f-44cb-4c08-8559-58ad5e1bf0ab"/>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d105afe69-792b-4961-b090-026c429ffaf6" dur="8" oct="5" pname="e" stem.dir="down" xml:id="ox3b4deef0-bf9a-4f05-b274-c56dd6fa66b6">
+                          <accid accid="f" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d97e9aebf-1748-47ed-a45c-62ca0c2e6904" xml:id="ox81642c4f-44cb-4c08-8559-58ad5e1bf0ab"/>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d105afe69-792b-4961-b090-026c429ffaf6" dur="16" oct="5" pname="e" stem.dir="down" xml:id="x3b4deef0-bf9a-4f05-b274-c56dd6fa66b6">
+                          <accid accid="f" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d97e9aebf-1748-47ed-a45c-62ca0c2e6904" xml:id="x81642c4f-44cb-4c08-8559-58ad5e1bf0ab"/>
+                        </note>
+                      </reg>
+                    </choice>
                   </beam>
                 </layer>
               </staff>
@@ -261,14 +270,30 @@
               <staff n="1" xml:id="x5daff71c-8af2-4c3b-b262-184b2c5849a7">
                 <layer n="1" xml:id="xd0f9a62a-576d-4774-af56-ca171e1af731">
                   <beam corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#bce6bb4ec-794a-490d-ae1a-07091c4c5279 ../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#bb83246f3-d026-4159-bcc0-aa875e1aeba6" xml:id="x24e89f6a-04f9-49ce-a66f-2a4f7d1960fc">
-                    <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#dfa2bf168-85da-456e-b31e-d061790d62f9" dur="8" oct="5" pname="e" stem.dir="down" xml:id="xa5da99b8-07fb-4244-b242-50e1f3093691">
-                      <accid accid="f" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d29511ccc-10f1-48d3-81ac-fc764f3e3698" xml:id="x16e8ecfb-1696-441c-be4b-3a741abbd682"/>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#dfa2bf168-85da-456e-b31e-d061790d62f9" dur="16" oct="5" pname="e" stem.dir="down" xml:id="oxa5da99b8-07fb-4244-b242-50e1f3093691">
+                          <accid accid="f" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d29511ccc-10f1-48d3-81ac-fc764f3e3698" xml:id="ox16e8ecfb-1696-441c-be4b-3a741abbd682"/>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#dfa2bf168-85da-456e-b31e-d061790d62f9" dur="8" oct="5" pname="e" stem.dir="down" xml:id="xa5da99b8-07fb-4244-b242-50e1f3093691">
+                          <accid accid="f" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d29511ccc-10f1-48d3-81ac-fc764f3e3698" xml:id="x16e8ecfb-1696-441c-be4b-3a741abbd682"/>
+                        </note>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d917564c9-982a-4830-8355-f25b5c289297" dur="16" oct="5" pname="d" stem.dir="down" xml:id="x36812d42-afea-48fa-ac5e-85d0e9417a6f"/>
                     <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#dab0863f8-e6f3-465d-9bc2-8927dc667635" dur="16" oct="5" pname="c" stem.dir="down" xml:id="x40182a34-92d6-410f-bec6-a5f7ffe66bbe"/>
                   </beam>
                   <beam corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#b5b20f89b-bfaa-49b1-9ca4-6630a2481ecb ../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#b474b2dea-0631-4dc3-9ea9-8a9eda94b3c0" xml:id="x88e9f383-1b95-4387-8732-743f8a1acc72">
-                    <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#df8d0e36c-c61d-472b-99e3-0ff81b4641fc" dur="8" oct="5" pname="c" stem.dir="down" xml:id="x293168b7-526c-4761-a989-43c01b9ae6cd"/>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#df8d0e36c-c61d-472b-99e3-0ff81b4641fc" dur="16" oct="5" pname="c" stem.dir="down" xml:id="ox293168b7-526c-4761-a989-43c01b9ae6cd"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#df8d0e36c-c61d-472b-99e3-0ff81b4641fc" dur="8" oct="5" pname="c" stem.dir="down" xml:id="x293168b7-526c-4761-a989-43c01b9ae6cd"/>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#ddd02339d-c3cc-4e31-8bb4-efba9e5fa401" dur="16" oct="4" pname="b" stem.dir="down" xml:id="x3dd84029-203b-4290-badf-92b3242c522a">
                       <supplied resp="#bw">
                         <accid accid.ges="f" xml:id="x90f3423e-4c9e-4459-b074-379d2dfa6868"/>
@@ -290,14 +315,28 @@
               <staff n="1" xml:id="xb51510c6-f62e-438e-b84e-bf5cc93b5d1c">
                 <layer n="1" xml:id="xd55a100a-3e78-4216-be46-530097befaaa">
                   <beam corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#de5315ccc-3888-41cd-9226-b29c34fc06bd ../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d75b0ef09-8b8e-44d3-9deb-9f179a561566" xml:id="xf660cbbb-c736-45c1-a6b6-6bef77dc42fc">
-                    <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d004cf529-c532-48b8-b83e-fc85426fdba9" dur="8" oct="5" pname="f" stem.dir="down" xml:id="x5138323f-92c4-46cd-862a-50f79f4163a9"/>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d004cf529-c532-48b8-b83e-fc85426fdba9" dur="16" oct="5" pname="f" stem.dir="down" xml:id="ox5138323f-92c4-46cd-862a-50f79f4163a9"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d004cf529-c532-48b8-b83e-fc85426fdba9" dur="8" oct="5" pname="f" stem.dir="down" xml:id="x5138323f-92c4-46cd-862a-50f79f4163a9"/>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d9fa7112c-349d-4683-80f8-cb7ff4478f62" dur="16" oct="5" pname="e" stem.dir="down" xml:id="x4afa6544-7e2a-4b07-88d5-e7666d7ae796">
                       <accid accid="f" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d070bbf99-07c5-48a4-9a68-baa06d7f711e" xml:id="xa58c1bb4-bf76-4a2e-8a55-c97be03aaccc"/>
                     </note>
                     <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d362d8f02-a9f4-489a-8fbb-64b4e7b56c7c" dur="16" oct="5" pname="d" stem.dir="down" xml:id="x6baa6e62-5b9e-4995-8436-666243ec19a5"/>
                   </beam>
                   <beam corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#b4c461697-3b12-44ff-8f3c-918cfc584d56 ../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#bb1b9e0b9-00bd-47d0-a4e8-c6c00252d985" xml:id="x238b2067-644a-4ae7-be0b-83304708f5b3">
-                    <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d08900943-51ef-4b16-be5d-8ac1c85ecced" dur="8" oct="5" pname="d" stem.dir="down" xml:id="xfbb2b13c-2b56-4464-bc42-69da827b7d72"/>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d08900943-51ef-4b16-be5d-8ac1c85ecced" dur="16" oct="5" pname="d" stem.dir="down" xml:id="oxfbb2b13c-2b56-4464-bc42-69da827b7d72"/>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d08900943-51ef-4b16-be5d-8ac1c85ecced" dur="8" oct="5" pname="d" stem.dir="down" xml:id="xfbb2b13c-2b56-4464-bc42-69da827b7d72"/>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#d13a004af-8ce9-46f1-b9ec-f1576e64c2e8" dur="16" oct="5" pname="c" stem.dir="down" xml:id="x1e52c4e4-9d5e-4f2b-8372-83251791f5f4"/>
                     <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz07_dt.xml#da1520f44-b19a-46c2-82a8-81f8ec39d613" dur="16" oct="4" pname="b" stem.dir="down" xml:id="xe03a5b7e-468c-4c98-9c02-c867fc8d09af">
                       <supplied resp="#bw">
