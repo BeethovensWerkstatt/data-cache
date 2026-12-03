@@ -144,7 +144,7 @@
           <p xml:id="x3422a12c-4e0c-4637-a8b3-304bd73a5043">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-11-22" n="2" resp="#bw">
+      <change isodate="2026-12-03" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -258,16 +258,9 @@
                         <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p005_wz05_dt.xml#d97a89e1f-89c4-4eac-b74d-e5c3c26ff495" dur="8" oct="4" pname="d" stem.dir="down" xml:id="x08b98323-8aab-4394-987c-3b1dab1ff29f"/>
                       </reg>
                     </choice>
-                    <choice>
-                      <orig>
-                        <rest corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p005_wz05_dt.xml#dfa85e8c6-73c8-4d4c-a4f4-c004277447a4" dur="16" xml:id="ox284d1d26-e828-4bfd-9a4b-eca5acf22a3b"/>
-                      </orig>
-                      <reg resp="#bw">
-                        <rest corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p005_wz05_dt.xml#dfa85e8c6-73c8-4d4c-a4f4-c004277447a4" dur="16" xml:id="x284d1d26-e828-4bfd-9a4b-eca5acf22a3b">
-                          <dot corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p005_wz05_dt.xml#d391e0d58-2264-4602-b42c-22e92cdb2e17" xml:id="db828c0bf-95dd-475d-8d6d-080acd5be39d"/>
-                        </rest>
-                      </reg>
-                    </choice>
+                    <rest corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p005_wz05_dt.xml#dfa85e8c6-73c8-4d4c-a4f4-c004277447a4" dur="16" xml:id="x284d1d26-e828-4bfd-9a4b-eca5acf22a3b">
+                      <dot corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p005_wz05_dt.xml#d27b4673b-479a-4a03-999f-c3581cc5b0f3" xml:id="db828c0bf-95dd-475d-8d6d-080acd5be39d"/>
+                    </rest>
                     <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p005_wz05_dt.xml#dfd405645-23d0-4383-9f65-d93a7bd93050" dur="32" oct="3" pname="b" stem.dir="down" xml:id="x413147bc-e46e-427d-a990-41cfef39c028">
                       <supplied resp="#bw">
                         <accid accid.ges="f" xml:id="xfe1f1a45-5465-4355-9d09-bacb3a56ac3c"/>
@@ -439,11 +432,22 @@
               <staff n="2" xml:id="xbf8f90d2-622e-4395-a1bc-37dfe92378d7">
                 <layer n="1" xml:id="x3770364f-9dc0-4a66-8b49-5663106d8e16">
                   <chord corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p005_wz05_dt.xml#dbbf597b7-235a-4ddc-9ea9-40a674787642" dur="4" stem.dir="down" xml:id="x778cf69e-0377-4e25-bb29-6f8def45f6c1">
-                    <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p005_wz05_dt.xml#d6ec77fca-0985-4c3b-a2d1-95aa07020678" dur="4" oct="2" pname="e" xml:id="x1180e69c-241a-4b30-a09e-2977f14ccd27">
-                      <supplied resp="#bw">
-                        <accid accid.ges="f" xml:id="x0071ecf7-1ab1-4b88-8cde-1b46b3672862"/>
-                      </supplied>
-                    </note>
+                    <choice>
+                      <orig>
+                        <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p005_wz05_dt.xml#d6ec77fca-0985-4c3b-a2d1-95aa07020678" dur="4" oct="2" pname="d" xml:id="ox1180e69c-241a-4b30-a09e-2977f14ccd27">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="ox0071ecf7-1ab1-4b88-8cde-1b46b3672862"/>
+                          </supplied>
+                        </note>
+                      </orig>
+                      <reg resp="#bw">
+                        <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p005_wz05_dt.xml#d6ec77fca-0985-4c3b-a2d1-95aa07020678" dur="4" oct="2" pname="e" xml:id="x1180e69c-241a-4b30-a09e-2977f14ccd27">
+                          <supplied resp="#bw">
+                            <accid accid.ges="f" xml:id="x0071ecf7-1ab1-4b88-8cde-1b46b3672862"/>
+                          </supplied>
+                        </note>
+                      </reg>
+                    </choice>
                     <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p005_wz05_dt.xml#d90f189f9-59b6-4795-9234-84c819a5836e" dur="4" oct="3" pname="e" xml:id="x35cb9323-63d4-4d4b-b9a2-16a538a1d72e">
                       <supplied resp="#bw">
                         <accid accid.ges="f" xml:id="xb099f5cd-81d9-41a5-ab94-43d078fe94f2"/>
