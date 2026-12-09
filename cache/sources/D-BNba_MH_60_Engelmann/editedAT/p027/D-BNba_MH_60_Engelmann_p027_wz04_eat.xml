@@ -5,9 +5,9 @@
     <fileDesc xml:id="hbe083f99-3d29-453d-9c0c-1b5e41a9d7f6">
       <titleStmt xml:id="h9c4a4754-775c-4153-930e-13dc4e0911fb">
         <title xml:id="h46e25404-f63d-42e7-8419-b09b2abfde32">Ludwig van Beethoven, Skizzenbuch "Engelmann" zu den Diabelli-Variationen op. 120 und der 9. Sinfonie op. 125, Autograph – auto-generated Annotated Transcription with explicit editorial markup</title>
-        <composer xml:id="h69358af5-1945-4dc0-a905-f895bb2676a8">
-          <persName xml:id="hc1b97a81-04fc-428d-8f0f-aacbc061d65b">Beethoven, Ludwig van</persName>
-        </composer>
+        <respStmt>
+          <persName role="cmp">Beethoven, Ludwig van</persName>
+        </respStmt>
         <editor xml:id="h74e02712-3e9d-47df-b10c-9f5f8ec25bd3">
           <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x2bdba778-0a37-49d2-b93e-4265d02e8abe">Beethovens Werkstatt</corpName>
         </editor>
@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="x94a57f7e-d118-4fb5-9f6a-6dea36f51c7f">
           <name xml:id="xeae57269-a31c-4321-b75e-7bb6a488e2c4">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
+        <application version="3f525b0b2cedb24b13a1f377f050d44972874781" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="x35e5909f-d4e3-42c6-915b-c0eb0936665f">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-11-22" n="2" resp="#bw">
+      <change isodate="2026-12-09" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -300,7 +300,6 @@
               </staff>
             </measure>
             <measure corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p027_wz04_dt.xml#dd1398433-6f6c-478b-a681-fc037fd76f41" n="3" xml:id="x46f37053-5fac-4dc4-abdc-f84d96f17a29">
-              <!-- ToDo! Unklare Lesart: mit dem FX ein leeres unclear einfügen -->
               <staff n="1" xml:id="xf2748c10-443b-478d-ac12-9d2b393cdde9">
                 <layer n="1" xml:id="xd1bca4ea-b040-4ae6-992d-3563fb30a3c7">
                   <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p027_wz04_dt.xml#d416bb4f3-87d6-46ab-a627-13625fec4265" dur="4" oct="6" pname="d" stem.dir="down" xml:id="x9e72c744-eb68-46d0-9ce1-6ecadbff936e">
@@ -319,7 +318,6 @@
               </staff>
             </measure>
             <measure corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p027_wz04_dt.xml#d54e5f8d4-03ca-4107-b95e-d713c885d6c7" n="4" xml:id="xa61b4549-9b4a-49ad-83b3-2ff1b7937678">
-              <!-- ToDo! Unklare Lesart: mit dem FX ein leeres unclear einfügen -->
               <staff n="1" xml:id="xc55b7fbc-a1a8-4e2b-b145-88e0966345dc">
                 <layer n="1" xml:id="x55458e14-d0ba-4bbc-bd55-d8abe4cbf3df">
                   <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p027_wz04_dt.xml#dcfece911-adbf-474d-9224-63211d5980a3" dur="4" oct="5" pname="a" stem.dir="down" xml:id="x50c77fcf-321b-4707-b7d2-d950f6baef6c"/>
