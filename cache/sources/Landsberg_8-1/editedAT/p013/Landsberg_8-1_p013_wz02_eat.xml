@@ -5,9 +5,9 @@
     <fileDesc xml:id="ha0f112e3-b71b-45af-b4b9-e5a1ab24c7d9">
       <titleStmt xml:id="h3745f6c4-6abe-4b1f-83c9-53bbc9f00503">
         <title xml:id="hac441280-c38d-4dc4-9ce5-d1ed7abc4e4a">Beethoven, Ludwig van: Sinfonien. Skizzen; d-Moll; op. 125[cover title, by Anton Gräffer:] Notirungsbuch | O | 36 – auto-generated Annotated Transcription with explicit editorial markup</title>
-        <composer xml:id="h58edc35a-a0cc-407c-b368-399f7eda05c6">
-          <persName xml:id="hcbf96124-c1f9-4daa-a3b7-3d3273c2dc4f">Beethoven, Ludwig van</persName>
-        </composer>
+        <respStmt>
+          <persName role="cmp">Beethoven, Ludwig van</persName>
+        </respStmt>
         <editor xml:id="hd1a3a8cc-aaf0-4e68-93c1-d7e6b0627df0">
           <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x1c4595ce-7e25-420d-9c0f-20b15c6744c3">Beethovens Werkstatt</corpName>
         </editor>
@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="x8531826c-57c2-4420-a6fb-7a2059ac73d7">
           <name xml:id="xd9cec2ed-3f14-466d-bb0b-dc8ec27b0c9f">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
+        <application version="3f525b0b2cedb24b13a1f377f050d44972874781" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="xc8edef2c-8cc9-4370-833f-ab43f9415f65">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-11-22" n="2" resp="#bw">
+      <change isodate="2026-12-09" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -501,7 +501,6 @@
                 </layer>
               </staff>
               <dynam corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz02_dt.xml#d45ccf1bc-984d-4e3f-bc6b-57b49d81d66b" layer="1" place="below" staff="1" tstamp="1.5" xml:id="xf32a57b0-832c-4fa1-98e5-39365730eeac">cresc.</dynam>
-              <!-- ToDo! Unklare Lesart: Oktavierung unklar-->
               <octave corresp="../diplomaticTranscripts/Landsberg_8-1_p013_wz02_dt.xml#d66778cc7-811b-40db-9331-7b0577bbcaa1" dis="8" dis.place="below" endid="#x7f133c39-9ae3-4dc5-9efd-e00b68ff94c7" layer="1" staff="1" startid="#xb42d6ce1-045c-4bd0-8f0e-81f780e3c99e" xml:id="xaff5bece-e010-4593-be6f-e4d59a566c9c"/>
             </measure>
             <measure n="13" right="invis" xml:id="x689e4c9d-6230-4dc9-ad67-eeb0cb7a95ff">
