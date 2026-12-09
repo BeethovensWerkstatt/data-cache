@@ -6,9 +6,9 @@
       <titleStmt xml:id="h9c4a4754-775c-4153-930e-13dc4e0911fb">
         <title xml:id="h46e25404-f63d-42e7-8419-b09b2abfde32">Ludwig van Beethoven, Skizzenbuch "Engelmann" zu den Diabelli-Variationen op. 120 und der 9. Sinfonie op. 125, Autograph – auto-generated Annotated Transcription with explicit editorial markup</title>
         <title type="abbreviated" xml:id="xdeecb890-a19e-4fe6-b29c-98d7623f23c4">Engelmann</title>
-        <composer xml:id="h69358af5-1945-4dc0-a905-f895bb2676a8">
-          <persName xml:id="hc1b97a81-04fc-428d-8f0f-aacbc061d65b">Beethoven, Ludwig van</persName>
-        </composer>
+        <respStmt>
+          <persName role="cmp">Beethoven, Ludwig van</persName>
+        </respStmt>
         <editor xml:id="h74e02712-3e9d-47df-b10c-9f5f8ec25bd3">
           <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x6c4f8220-d101-4d92-bb14-80077891c811">Beethovens Werkstatt</corpName>
         </editor>
@@ -33,7 +33,7 @@
         <application type="plugin" version="4.0.0" xml:id="x94349a84-de8c-4bff-b376-b95607ac0d93">
           <name xml:id="x53f3936b-2d3a-4a5b-a7ab-adfe2096af10">Sibelius to MEI 4 Exporter (4.0.0)</name>
         </application>
-        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
+        <application version="3f525b0b2cedb24b13a1f377f050d44972874781" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -130,7 +130,6 @@
           <category class="#bw_file_type" xml:id="bw_document_reconstruction"/>
         </taxonomy>
         <taxonomy xml:id="h52621c33-f190-421b-ae58-5a5dfe082dc6">
-          <category class="#bw_module" xml:id="bw_module"/>
           <category class="#bw_module" xml:id="bw_module4"/>
         </taxonomy>
         <taxonomy xml:id="h61fb0840-7f9e-4c74-8aa8-769d06fb4425">
@@ -146,7 +145,7 @@
           <p xml:id="x8b0e0f84-4911-420e-9b6b-37c7337980ae">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-11-22" n="2" resp="#bw">
+      <change isodate="2026-12-09" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -167,11 +166,11 @@
                 -->
         <score>
           <scoreDef xml:id="x9decf349-9be4-49b3-9bb5-7facb77e6998">
-            <supplied resp="#bw">
-              <meterSig xml:id="x2f4a41da-ab9e-4213-8aec-f63c1521cf8f"/>
-            </supplied>
             <staffGrp bar.thru="true" xml:id="x3dfd2c12-92c7-4534-b6ac-603860e8402e">
               <staffDef lines="5" n="1" xml:id="xc89998eb-2f68-4686-aef3-c0d3e6503cf1">
+                <supplied resp="#bw">
+                  <meterSig xml:id="x2f4a41da-ab9e-4213-8aec-f63c1521cf8f"/>
+                </supplied>
                 <keySig xml:id="k91871e41-ab8a-484f-b486-89c749d3e7d6">
                   <keyAccid accid="n" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p020_wz13_dt.xml#ddbe2530e-ad83-415a-bb0d-7409a3606cb4" pname="b" xml:id="ke5c89096-9ea1-46e5-a5d8-a3b9ddb332b4"/>
                   <keyAccid accid="n" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p020_wz13_dt.xml#d3c7dba8d-b2de-4dc0-8109-18a27eba2cfd" pname="e" xml:id="ke7af56ac-4bca-418f-9662-86ecebfb6a9b"/>
@@ -200,15 +199,13 @@
               </dir>
             </measure>
             <scoreDef xml:id="x8d85a691-d855-4b7e-a4f2-90108f29e84e">
-              <supplied resp="#bw">
-                <meterSig xml:id="xa874cbcf-935a-48bd-9b93-eca9034ba3f3"/>
-              </supplied>
               <staffGrp bar.thru="true" xml:id="xa884e0cb-4d13-4833-83b6-9aa2aca83241">
                 <staffDef lines="5" n="1" xml:id="c34ab6705-dfa4-49ea-8155-b54512a37ec7">
+                  <supplied resp="#bw">
+                    <meterSig xml:id="xa874cbcf-935a-48bd-9b93-eca9034ba3f3"/>
+                  </supplied>
                   <keySig xml:id="xaf38f86b-5f46-4d5e-88d0-8c937da4d03e">
-                    <supplied resp="#bw">
-                      <keyAccid accid="n" pname="b" xml:id="xf90762ef-648e-48cd-89e2-e6d6d5ec6467"/>
-                    </supplied>
+                    <keyAccid accid="n" corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p020_wz13_dt.xml#x8a360d46-83ec-4290-9f7c-2b840ee0caea" pname="b" xml:id="xf90762ef-648e-48cd-89e2-e6d6d5ec6467"/>
                     <supplied resp="#bw">
                       <keyAccid accid="n" pname="e" xml:id="x5c76baae-a67c-47ce-a9a4-24ef2d6cf623"/>
                     </supplied>
