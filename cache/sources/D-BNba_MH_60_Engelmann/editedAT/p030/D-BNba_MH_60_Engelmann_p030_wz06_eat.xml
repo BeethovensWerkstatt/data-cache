@@ -5,9 +5,9 @@
     <fileDesc xml:id="hbe083f99-3d29-453d-9c0c-1b5e41a9d7f6">
       <titleStmt xml:id="h9c4a4754-775c-4153-930e-13dc4e0911fb">
         <title xml:id="h46e25404-f63d-42e7-8419-b09b2abfde32">Ludwig van Beethoven, Skizzenbuch "Engelmann" zu den Diabelli-Variationen op. 120 und der 9. Sinfonie op. 125, Autograph – auto-generated Annotated Transcription with explicit editorial markup</title>
-        <composer xml:id="h69358af5-1945-4dc0-a905-f895bb2676a8">
-          <persName xml:id="hc1b97a81-04fc-428d-8f0f-aacbc061d65b">Beethoven, Ludwig van</persName>
-        </composer>
+        <respStmt>
+          <persName role="cmp">Beethoven, Ludwig van</persName>
+        </respStmt>
         <editor xml:id="h74e02712-3e9d-47df-b10c-9f5f8ec25bd3">
           <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x9111cd34-c09a-4be1-805c-fe0c4128af41">Beethovens Werkstatt</corpName>
         </editor>
@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="x1342220d-c02c-4661-b5f6-f5a3068070db">
           <name xml:id="xf48d46da-c2c0-40db-9710-17ecd875af15">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
+        <application version="3f525b0b2cedb24b13a1f377f050d44972874781" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="xde59d24e-809f-4280-a178-6ed866de30bb">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-11-22" n="2" resp="#bw">
+      <change isodate="2026-12-09" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -207,7 +207,6 @@
               <staff n="1" xml:id="x49863dd4-af3c-4bd0-9192-77f0d627103c">
                 <layer n="1" xml:id="xa917fc11-6397-4f76-aa0b-d4ea185dbb4c">
                   <chord corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p030_wz06_dt.xml#d0e738978-7ac7-40d9-9eb0-f94a7d8947f4" dur="4" stem.dir="down" xml:id="xb8a0ed35-8d3d-4063-84ec-03ce2c96d4e2">
-                    <!-- ToDo! Unklare Lesart: mit dem FX ein leeres unclear einfügen -->
                     <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p030_wz06_dt.xml#d78820de6-4db1-46c9-809e-b15d4b901587" dur="4" oct="4" pname="c" xml:id="xbd610897-d0ae-4147-ac66-08a8943e68cb"/>
                     <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p030_wz06_dt.xml#dade0b53c-9f47-4929-8cdc-33d9c4228c22" dur="4" oct="4" pname="e" xml:id="x1315ad01-ae89-49fd-9987-e573231fe45f"/>
                   </chord>
