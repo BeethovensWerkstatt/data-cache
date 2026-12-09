@@ -5,9 +5,9 @@
     <fileDesc xml:id="ha0f112e3-b71b-45af-b4b9-e5a1ab24c7d9">
       <titleStmt xml:id="h3745f6c4-6abe-4b1f-83c9-53bbc9f00503">
         <title xml:id="hac441280-c38d-4dc4-9ce5-d1ed7abc4e4a">Beethoven, Ludwig van: Sinfonien. Skizzen; d-Moll; op. 125[cover title, by Anton Gräffer:] Notirungsbuch | O | 36 – auto-generated Annotated Transcription with explicit editorial markup</title>
-        <composer xml:id="h58edc35a-a0cc-407c-b368-399f7eda05c6">
-          <persName xml:id="hcbf96124-c1f9-4daa-a3b7-3d3273c2dc4f">Beethoven, Ludwig van</persName>
-        </composer>
+        <respStmt>
+          <persName role="cmp">Beethoven, Ludwig van</persName>
+        </respStmt>
         <editor xml:id="hd1a3a8cc-aaf0-4e68-93c1-d7e6b0627df0">
           <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="xc54560e6-0f29-432d-b630-ca36d1e4100e">Beethovens Werkstatt</corpName>
         </editor>
@@ -32,7 +32,7 @@
         <application type="plugin" version="4.0.0" xml:id="x09fadbcd-a598-4e2e-9cf5-800ff50dcd3b">
           <name xml:id="x5aa27fac-34ed-489d-bc25-a79cf3f24449">Sibelius to MEI 4 Exporter (4.0.0)</name>
         </application>
-        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
+        <application version="3f525b0b2cedb24b13a1f377f050d44972874781" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="x7b9f7c5b-bdf8-447c-ab85-44f5b18577c0">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-11-22" n="2" resp="#bw">
+      <change isodate="2026-12-09" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -2526,8 +2526,7 @@
                   <mSpace xml:id="s09abf152-3e57-4e83-89cb-061c13a789af"/>
                 </layer>
               </staff>
-              <!-- ToDo! Unklare Lesart: Zeichen über dem simile: mit dem FX ein leeres unclear einfügen -->
-              <dir corresp="../diplomaticTranscripts/Landsberg_8-1_p010_wz01_dt.xml#dd2d6a039-84df-43a1-a42a-e6d3ae321663" layer="1" place="within" staff="1" tstamp="0" xml:id="x6d725bdd-23d8-48b7-864b-c85216a210e0">simile</dir>
+              <dir corresp="../diplomaticTranscripts/Landsberg_8-1_p010_wz01_dt.xml#d16033f26-599c-47cb-a96b-82a5a22912d5" layer="1" place="within" staff="1" tstamp="0" xml:id="x6d725bdd-23d8-48b7-864b-c85216a210e0">simile</dir>
             </measure>
             <measure join="#tf94fd68e-c7bf-49b2-a59b-0f52752b9ecf" metcon="false" n="115" right="invis" xml:id="xef32c6aa-c889-42e0-b874-54aac504c630">
               <staff n="1" xml:id="xef4922bd-ab8a-4d1c-a1be-04e70ffb920f">
