@@ -5,9 +5,9 @@
     <fileDesc xml:id="hbe083f99-3d29-453d-9c0c-1b5e41a9d7f6">
       <titleStmt xml:id="h9c4a4754-775c-4153-930e-13dc4e0911fb">
         <title xml:id="h46e25404-f63d-42e7-8419-b09b2abfde32">Ludwig van Beethoven, Skizzenbuch "Engelmann" zu den Diabelli-Variationen op. 120 und der 9. Sinfonie op. 125, Autograph – auto-generated Annotated Transcription with explicit editorial markup</title>
-        <composer xml:id="h69358af5-1945-4dc0-a905-f895bb2676a8">
-          <persName xml:id="hc1b97a81-04fc-428d-8f0f-aacbc061d65b">Beethoven, Ludwig van</persName>
-        </composer>
+        <respStmt>
+          <persName role="cmp">Beethoven, Ludwig van</persName>
+        </respStmt>
         <editor xml:id="h74e02712-3e9d-47df-b10c-9f5f8ec25bd3">
           <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x955925e8-87db-4639-8b80-6ea484e31c5d">Beethovens Werkstatt</corpName>
         </editor>
@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="xed949e3e-5257-44e4-ac40-b59520ffb0f5">
           <name xml:id="x9ea80916-68a7-43df-b898-817c2c739467">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
+        <application version="3f525b0b2cedb24b13a1f377f050d44972874781" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="x6e22baaa-831d-41c4-8db4-912b553fe01f">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-11-22" n="2" resp="#bw">
+      <change isodate="2026-12-09" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -490,7 +490,6 @@
                   </beam>
                 </layer>
               </staff>
-              <!-- ToDo! unklar, ob hier noch eine ganze Note wie im Faksimile ergänzt werden muss. Lässt sich die Darstellung (Balkung) der ersten 16tel Gruppe optimieren? -->
               <staff n="2" xml:id="xc9274156-cff2-448a-8ffd-3bfed02e9f48">
                 <layer n="1" xml:id="x49062085-f8b0-49eb-b312-bdcba39a32ae">
                   <beam corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p031_wz02_dt.xml#b6fc31c38-16b7-424a-8d58-cfe65a053621 ../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p031_wz02_dt.xml#beaea2e8f-97ea-4111-9656-64bbceb7c99b" xml:id="xeaec3827-b45a-49cf-90bd-666521a9a457">
