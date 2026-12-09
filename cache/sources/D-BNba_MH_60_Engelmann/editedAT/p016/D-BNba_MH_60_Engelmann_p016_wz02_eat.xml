@@ -5,9 +5,9 @@
     <fileDesc xml:id="hbe083f99-3d29-453d-9c0c-1b5e41a9d7f6">
       <titleStmt xml:id="h9c4a4754-775c-4153-930e-13dc4e0911fb">
         <title xml:id="h46e25404-f63d-42e7-8419-b09b2abfde32">Ludwig van Beethoven, Skizzenbuch "Engelmann" zu den Diabelli-Variationen op. 120 und der 9. Sinfonie op. 125, Autograph – auto-generated Annotated Transcription with explicit editorial markup</title>
-        <composer xml:id="h69358af5-1945-4dc0-a905-f895bb2676a8">
-          <persName xml:id="hc1b97a81-04fc-428d-8f0f-aacbc061d65b">Beethoven, Ludwig van</persName>
-        </composer>
+        <respStmt>
+          <persName role="cmp">Beethoven, Ludwig van</persName>
+        </respStmt>
         <editor xml:id="h74e02712-3e9d-47df-b10c-9f5f8ec25bd3">
           <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="xb5647fdd-9d0a-4a64-afd9-e7b4dfebda8c">Beethovens Werkstatt</corpName>
         </editor>
@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="x40319991-1805-4cd4-95b3-e708f985f463">
           <name xml:id="x0fae3bbe-b517-407a-bb34-59989f0bc5e5">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
+        <application version="3f525b0b2cedb24b13a1f377f050d44972874781" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="x155ec119-32b9-4e9c-9d63-e937a95b4e71">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-11-22" n="2" resp="#bw">
+      <change isodate="2026-12-09" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -411,7 +411,6 @@
               <tie corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p016_wz02_dt.xml#d36e4537c-fea2-4f86-ad5d-6ccee75ab23e" curvedir="above" endid="#x39a6c2ff-93de-4c1e-95cc-2935fe9a9a58" startid="#xccba9753-95ff-4e11-99e6-dc354f1c8b93" xml:id="x60697bd4-26f6-40ce-b1b4-a5667932c466"/>
               <tie corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p016_wz02_dt.xml#dc2566c7d-71d4-4c70-8003-377767ec3de9" curvedir="above" endid="#x6d434e06-9aed-492c-80a1-3c46a1b2b1eb" startid="#xd7acb515-f282-442f-a707-c4f52e95bd83" xml:id="xc6de52be-8dda-4123-822a-0c95c355b2cd"/>
               <dir corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p016_wz02_dt.xml#d647de4bc-e504-40ba-9632-49a3372df595" layer="1" place="within" staff="2" tstamp="1.5" xml:id="x3fe586bc-a3b9-409b-b8c1-ecf34ebf9d8b">simile</dir>
-              <!-- ToDo! Unklare Lesart: unclear einfügen und Annotation: 2. und 3. Zeichen: könnte “siml” heißen -->
               <dir corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p016_wz02_dt.xml#d30eea95c-2ee3-4d37-a1fe-31d1863d7ecf" layer="1" place="within" staff="2" tstamp="2" xml:id="x5be0b9ca-7da1-4fe2-8ebd-c67eefd6c79a">simile</dir>
               <dir corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p016_wz02_dt.xml#d01313fd1-ed55-48ed-a92b-c7050e85f0fc" layer="1" place="within" staff="2" tstamp="2.5" xml:id="xe8854cb3-223b-469e-bc94-e48597e39d45">simile</dir>
             </measure>
