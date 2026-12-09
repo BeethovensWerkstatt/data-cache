@@ -5,9 +5,9 @@
     <fileDesc xml:id="hbe083f99-3d29-453d-9c0c-1b5e41a9d7f6">
       <titleStmt xml:id="h9c4a4754-775c-4153-930e-13dc4e0911fb">
         <title xml:id="h46e25404-f63d-42e7-8419-b09b2abfde32">Ludwig van Beethoven, Skizzenbuch "Engelmann" zu den Diabelli-Variationen op. 120 und der 9. Sinfonie op. 125, Autograph – auto-generated Annotated Transcription with explicit editorial markup</title>
-        <composer xml:id="h69358af5-1945-4dc0-a905-f895bb2676a8">
-          <persName xml:id="hc1b97a81-04fc-428d-8f0f-aacbc061d65b">Beethoven, Ludwig van</persName>
-        </composer>
+        <respStmt>
+          <persName role="cmp">Beethoven, Ludwig van</persName>
+        </respStmt>
         <editor xml:id="h74e02712-3e9d-47df-b10c-9f5f8ec25bd3">
           <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x14c797c5-67f5-4f5d-9079-e73a82aecb18">Beethovens Werkstatt</corpName>
         </editor>
@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="x790d01b9-17cd-41a4-afa8-09442c85a702">
           <name xml:id="x3a47004e-c6f2-4ccc-ae63-0e2077a9e4f6">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
+        <application version="3f525b0b2cedb24b13a1f377f050d44972874781" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="xe70118fd-21b2-42fd-a4c9-95075a452307">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-11-22" n="2" resp="#bw">
+      <change isodate="2026-12-09" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -1641,7 +1641,7 @@
                       <accid accid.ges="f" xml:id="x21707d94-2c65-422f-ad9c-d20f1eddb44a"/>
                     </supplied>
                   </note>
-                  <beam corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p018_wz01_dt.xml#b901ed7dd-232e-4304-9381-2b5e2a949d4f" xml:id="x6f0e6890-61ee-45e3-8f5d-232b10159afa">
+                  <beam corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p018_wz01_dt.xml#b901ed7dd-232e-4304-9381-2b5e2a949d4f" place="mixed" xml:id="x6f0e6890-61ee-45e3-8f5d-232b10159afa">
                     <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p018_wz01_dt.xml#dedab9c10-8014-4b69-9295-bc46ed2fad22" dur="16" oct="3" pname="b" stem.dir="up" xml:id="xf948cb60-3a94-4668-94d9-576f8782c2f2">
                       <!-- ToDo! Kniebalken codieren -->
                       <supplied resp="#bw">
