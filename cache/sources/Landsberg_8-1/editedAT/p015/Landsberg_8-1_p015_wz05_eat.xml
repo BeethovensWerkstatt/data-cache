@@ -5,9 +5,9 @@
     <fileDesc xml:id="ha0f112e3-b71b-45af-b4b9-e5a1ab24c7d9">
       <titleStmt xml:id="h3745f6c4-6abe-4b1f-83c9-53bbc9f00503">
         <title xml:id="hac441280-c38d-4dc4-9ce5-d1ed7abc4e4a">Beethoven, Ludwig van: Sinfonien. Skizzen; d-Moll; op. 125[cover title, by Anton Gräffer:] Notirungsbuch | O | 36 – auto-generated Annotated Transcription with explicit editorial markup</title>
-        <composer xml:id="h58edc35a-a0cc-407c-b368-399f7eda05c6">
-          <persName xml:id="hcbf96124-c1f9-4daa-a3b7-3d3273c2dc4f">Beethoven, Ludwig van</persName>
-        </composer>
+        <respStmt>
+          <persName role="cmp">Beethoven, Ludwig van</persName>
+        </respStmt>
         <editor xml:id="hd1a3a8cc-aaf0-4e68-93c1-d7e6b0627df0">
           <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="xa4235efe-87d6-4ca5-99d2-2a7ccc196b02">Beethovens Werkstatt</corpName>
         </editor>
@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="x0d029c2b-99bf-4786-9fa2-2f21aa302948">
           <name xml:id="x462bdc2d-aebd-4354-b451-6017e7a01738">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
+        <application version="3f525b0b2cedb24b13a1f377f050d44972874781" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="x6d81af4f-737a-42e8-b47c-cf32ee851fe0">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-11-22" n="2" resp="#bw">
+      <change isodate="2026-12-09" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -215,8 +215,6 @@
                 </layer>
               </staff>
               <tie corresp="../diplomaticTranscripts/Landsberg_8-1_p015_wz05_dt.xml#d59ac8f7d-6366-404d-a4e2-1b47d00cb241" curvedir="below" endid="#x8b3f2d05-cf43-4b1a-9b0e-951d7017a8f7" startid="#x751d8719-2939-472e-b8b7-fbb535e5189a" xml:id="xf867e6e8-b87f-44bc-8e73-b72548edabef"/>
-              <!-- ToDo! Unklare Lesart: Bedeutung der Wellenlinie unklar. Wahrscheinlich kein Triller. <trill place="above" startid="#xcf04fe24-63e6-4448-a991-8d7b0d0eded8" tstamp2="2m+2.5"/>
-                            -->
             </measure>
             <measure corresp="../diplomaticTranscripts/Landsberg_8-1_p015_wz05_dt.xml#d50ef1451-0daf-4a59-b1bd-be1e41812700" n="2" xml:id="xd774ad82-6a44-49cf-a534-41865ec040f7">
               <staff n="1" xml:id="xe01bf157-8380-46b9-a13b-3fefa597476d">
