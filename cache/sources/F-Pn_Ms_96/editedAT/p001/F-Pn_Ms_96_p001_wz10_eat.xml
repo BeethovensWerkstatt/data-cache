@@ -5,9 +5,9 @@
     <fileDesc xml:id="hdc0ea51a-fcbd-44a2-bf3e-103471241cde">
       <titleStmt xml:id="ha00392f4-55a1-4524-bb01-7d5ebc39948f">
         <title xml:id="h8ed4cae2-30f3-4299-aea2-c51799b52200">BnF, département Musique, MS-96 – auto-generated Annotated Transcription with explicit editorial markup</title>
-        <composer xml:id="hfcc370de-6d26-4c9a-b5a5-0be6888835a4">
-          <persName xml:id="h6ad0e5d4-0ba3-4eff-a07d-b6e3000168fc"/>
-        </composer>
+        <respStmt>
+          <persName role="cmp">Beethoven, Ludwig van</persName>
+        </respStmt>
         <editor xml:id="h37d1ac86-f43d-4017-a29a-d0e6f18fe996">
           <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x25e36727-3ef3-49e6-af55-a46b194d0b5f">Beethovens Werkstatt</corpName>
         </editor>
@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="xba2fb8dc-8b47-4e22-af6a-1644f9f88e31">
           <name xml:id="x2c1842a9-f460-444e-941e-44994774bfde">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
+        <application version="3f525b0b2cedb24b13a1f377f050d44972874781" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="x1213b1ac-c5b7-41e7-bb7d-7df75d8dfbe4">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-11-22" n="2" resp="#bw">
+      <change isodate="2026-12-10" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -280,9 +280,7 @@
                   <space dur="4" xml:id="se34df317-a1f0-4220-9716-3e309344375c"/>
                   <space dur="4" xml:id="sbfb5137a-3281-46c8-84fb-88ee128ef10e"/>
                   <space dur="4" xml:id="s9deba62e-14a2-4ee8-9765-d1560a270d5d"/>
-                  <supplied resp="#bw">
-                    <clef line="4" shape="F" staff="1" tstamp="2.5" xml:id="x34cf7217-94fc-4dd1-b13c-3050830699ba"/>
-                  </supplied>
+                  <clef corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz10_dt.xml#d2a283b8b-46ce-49ce-bd31-8162323b58e5" line="4" shape="F" staff="1" tstamp="2.5" xml:id="x34cf7217-94fc-4dd1-b13c-3050830699ba"/>
                   <note corresp="../diplomaticTranscripts/F-Pn_Ms_96_p001_wz10_dt.xml#dbdd150bc-298a-4036-b4ba-a108ebe96e84" dur="4" oct="1" pname="g" stem.dir="down" xml:id="x8669e281-6ea8-460c-91c2-727814742493"/>
                 </layer>
               </staff>
