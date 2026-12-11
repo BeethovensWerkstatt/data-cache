@@ -5,9 +5,9 @@
     <fileDesc xml:id="hbe083f99-3d29-453d-9c0c-1b5e41a9d7f6">
       <titleStmt xml:id="h9c4a4754-775c-4153-930e-13dc4e0911fb">
         <title xml:id="h46e25404-f63d-42e7-8419-b09b2abfde32">Ludwig van Beethoven, Skizzenbuch "Engelmann" zu den Diabelli-Variationen op. 120 und der 9. Sinfonie op. 125, Autograph – auto-generated Annotated Transcription with explicit editorial markup</title>
-        <composer xml:id="h69358af5-1945-4dc0-a905-f895bb2676a8">
-          <persName xml:id="hc1b97a81-04fc-428d-8f0f-aacbc061d65b">Beethoven, Ludwig van</persName>
-        </composer>
+        <respStmt>
+          <persName role="cmp">Beethoven, Ludwig van</persName>
+        </respStmt>
         <editor xml:id="h74e02712-3e9d-47df-b10c-9f5f8ec25bd3">
           <corpName auth.uri="https://beethovens-werkstatt.de" xml:id="x168bd4ba-9e2c-498c-89e2-1441632a3cb2">Beethovens Werkstatt</corpName>
         </editor>
@@ -32,7 +32,7 @@
         <application type="plugin" version="4.1.0" xml:id="xc2c2c88e-e0e5-4a96-8ea8-cfddeaa45b88">
           <name xml:id="xdd390c56-8f4c-457b-b3c4-f87eaeb45e42">Sibelius to MEI 4 Exporter (4.1.0)</name>
         </application>
-        <application version="795e69aac6fcd017483e3377d1d4094ebf0e7616" xml:id="bw_liquifier">
+        <application version="3f525b0b2cedb24b13a1f377f050d44972874781" xml:id="bw_liquifier">
           <name>Liquifier</name>
           <ptr target="https://github.com/BeethovensWerkstatt/liquifier/"/>
         </application>
@@ -144,7 +144,7 @@
           <p xml:id="xb887d6c2-c79f-4456-80c5-f737092bcd8e">Imported file into data structure using XSLT.</p>
         </changeDesc>
       </change>
-      <change isodate="2026-11-22" n="2" resp="#bw">
+      <change isodate="2026-12-11" n="2" resp="#bw">
         <changeDesc>
           <p>
             File auto-generated using
@@ -188,7 +188,7 @@
                   <note corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz04_dt.xml#d531a8bcd-b3bb-4de4-a4e5-ab78abb582e3 ../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz04_dt.xml#d46004db8-aca0-4cd9-817d-f112b3c4bc18" dur="4" oct="2" pname="f" stem.dir="down" xml:id="x138899b0-5d44-4cad-b0e8-d0a9186cb3f8"/>
                 </layer>
               </staff>
-              <dir corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz04_dt.xml#d50cd3593-8367-456f-9a93-082fbf79e681" layer="1" place="within" staff="1" tstamp="0" xml:id="x1dc4b7bc-8b60-4803-9536-fc03e9c11557">pauke forte</dir>
+              <dir corresp="../diplomaticTranscripts/D-BNba_MH_60_Engelmann_p035_wz04_dt.xml#d50cd3593-8367-456f-9a93-082fbf79e681" layer="1" place="above" staff="1" tstamp="0" xml:id="x1dc4b7bc-8b60-4803-9536-fc03e9c11557">pauke forte</dir>
             </measure>
           </section>
         </score>
